@@ -2,6 +2,7 @@
 (() => {
 'use strict';
 const en = {
+"Mein Profil":"My profile","Google-Profil mit Foto oder Initialen. Über das IronLog-Logo geht es zur Startseite.":"Google profile with photo or initials. Tap the IronLog logo to go home.",
 "Google-Anmeldung für die Cloud-Sicherung.":"Google sign-in for cloud backups.",
 "IronLog-Projekt verbunden und Zugriffsrechte für private Sicherungen eingerichtet.":"IronLog project connected and access rules set up for private backups.",
 "Optionale Supabase-Cloud mit E-Mail-Code, automatischer Sicherung und Wiederherstellung.":"Optional Supabase cloud with email codes, automatic backup and restore.",

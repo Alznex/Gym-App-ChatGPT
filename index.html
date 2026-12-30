@@ -30,7 +30,7 @@
       <section class="view active" id="view-home">
         <div class="page-heading">
           <div><p class="eyebrow" id="today-label">DEIN TRAINING</p><h1>Auf geht's.</h1><p class="muted">Kleine Schritte. Stärker werden.</p></div>
-          <div class="avatar">A</div>
+          <button type="button" class="avatar" id="profile-button" aria-label="Mein Profil" aria-haspopup="dialog" data-no-translate>IL</button>
         </div>
         <div class="hero-card">
           <div class="hero-copy">
@@ -153,8 +153,9 @@
           <div id="cloud" data-no-translate></div>
         </div>
         <div class="panel settings-group">
-          <h2>Über IronLog</h2><p class="muted small">Version 0.3.2 · Offline-first Workout Tracker</p><details class="changes">
+          <h2>Über IronLog</h2><p class="muted small">Version 0.3.3 · Offline-first Workout Tracker</p><details class="changes">
             <summary>Versionsverlauf</summary>
+            <strong>0.3.3</strong><p>Google-Profil mit Foto oder Initialen. Über das IronLog-Logo geht es zur Startseite.</p>
             <strong>0.3.2</strong><p>Google-Anmeldung für die Cloud-Sicherung.</p>
             <strong>0.3.1</strong><p>IronLog-Projekt verbunden und Zugriffsrechte für private Sicherungen eingerichtet.</p>
             <strong>0.3.0</strong><p>Optionale Supabase-Cloud mit E-Mail-Code, automatischer Sicherung und Wiederherstellung.</p>
@@ -166,7 +167,6 @@
     </main>
 
     <nav class="bottom-nav" aria-label="Hauptnavigation">
-      <button class="nav-item active" data-nav="home"><span>⌂</span><small>Home</small></button>
       <button class="nav-item" data-nav="plans"><span>▤</span><small>Pläne</small></button>
       <button class="nav-item" data-nav="exercises"><span>◈</span><small>Übungen</small></button>
       <button class="nav-item nav-workout" data-nav="workout"><span>＋</span><small>Workout</small></button>

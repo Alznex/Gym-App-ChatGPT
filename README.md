@@ -1,4 +1,4 @@
-# IronLog – Gym Tracker (Version 0.3.2)
+# IronLog – Gym Tracker (Version 0.3.3)
 
 Mobile-first, offline-first Workout-Tracker als statische PWA für GitHub Pages.
 
@@ -19,6 +19,9 @@ Mobile-first, offline-first Workout-Tracker als statische PWA für GitHub Pages.
 - Workout-Historie, Monats- und Wochenkalender, Trainingsvolumen, Gewichts- und Wiederholungsverlauf sowie Körperdaten
 - JSON-Backup exportieren/importieren
 - PWA-Manifest und Offline-App-Shell
+
+## Version 0.3.3
+Profil auf der Startseite mit Google-Bild oder Initialen. Die untere Navigation hat fünf Einträge. Das Logo oben links öffnet die Startseite.
 
 ## Version 0.3.2
 Google-Login über Supabase. Anleitung in [CLOUD.md](CLOUD.md).

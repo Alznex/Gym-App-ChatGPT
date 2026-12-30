@@ -1,4 +1,4 @@
-/* IronLog 0.3.2 – local-first workout tracker */
+/* IronLog 0.3.3 – local-first workout tracker */
 (() => {
 'use strict';
 const $ = s => document.querySelector(s);
@@ -281,6 +281,51 @@ function showView(view){
  window.scrollTo(0,0);
 }
 function navSetup(){document.addEventListener('click',e=>{const b=e.target.closest('[data-nav]');if(b){e.preventDefault();showView(b.dataset.nav)}});const settingsButton=$('#quick-settings');if(settingsButton)settingsButton.addEventListener('click',()=>showView('settings'))}
+let profile=null;
+function fillAvatar(el){
+ const parts=(profile?.name||profile?.email?.split('@')[0]||'').trim().split(/\s+/);
+ const initials=[parts[0],parts.length>1?parts.at(-1):''].map(s=>Array.from(s)[0]||'').join('').toLocaleUpperCase(locale());
+ const label=initials||'IL', src=profile?.picture||'';
+ if(el.dataset.picture===src&&el.dataset.initials===label)return;
+ el.dataset.picture=src;el.dataset.initials=label;
+ el.textContent=label;
+ if(!src)return;
+ const image=new Image();
+ image.alt='';image.referrerPolicy='no-referrer';
+ image.onload=()=>{if(el.dataset.picture===src)el.replaceChildren(image)};
+ image.onerror=()=>{if(el.dataset.picture===src)delete el.dataset.picture};
+ image.src=src;
+}
+function updateProfile(value){
+ profile=value;
+ fillAvatar($('#profile-button'));
+ const card=$('#profile-card');
+ if(!card)return;
+ const en=state.settings.appLanguage==='en';
+ fillAvatar(card.querySelector('.avatar'));
+ card.querySelector('h2').textContent=profile?(profile.name||profile.email):(en?'Guest':'Gast');
+ card.querySelector('p').textContent=profile?(profile.name?profile.email:'Google'):(en?'Saved on this device':'Lokal auf diesem Gerät');
+ $('#profile-cloud').textContent=profile?(en?'Manage cloud backup':'Cloud-Sicherung verwalten'):(en?'Go to Google sign-in':'Zur Google-Anmeldung');
+}
+function openProfile(){
+ const en=state.settings.appLanguage==='en';
+ const plan=state.plans.find(p=>p.active);
+ openModal(`<section id="profile-card" data-no-translate>
+   <div class="profile-head"><strong>${en?'My profile':'Mein Profil'}</strong><button class="modal-close" aria-label="${en?'Close':'Schließen'}">×</button></div>
+   <div class="avatar" aria-hidden="true"></div><h2></h2><p class="muted small"></p>
+   <dl><div><dt>${en?'Active plan':'Aktiver Plan'}</dt><dd>${esc(plan?.name||(en?'None':'Keiner'))}</dd></div>
+   <div><dt>${en?'Workouts on device':'Trainings auf diesem Gerät'}</dt><dd>${state.sessions.length}</dd></div></dl>
+   <button id="profile-cloud" class="btn btn-primary btn-block"></button></section>`);
+ updateProfile(profile);
+ const close=$('#profile-card .modal-close');
+ close.onclick=()=>{closeModal();$('#profile-button').focus()};
+ close.focus();
+ $('#profile-card').onkeydown=e=>{if(e.key==='Escape')close.click()};
+ $('#profile-cloud').onclick=()=>{
+   closeModal();showView('settings');
+   $('#cloud').scrollIntoView({block:'center'});
+ };
+}
 function renderHome(){
  const now=new Date();$('#today-label').textContent=now.toLocaleDateString(locale(),{weekday:'long',day:'numeric',month:'long'}).toUpperCase();
  const start=new Date(now);start.setHours(0,0,0,0);start.setDate(start.getDate()-((start.getDay()+6)%7));
@@ -532,6 +577,7 @@ function importData(file){if(!file)return;const reader=new FileReader();reader.o
 function resetData(){if(!confirm('Wirklich alle lokalen IronLog-Daten löschen? Dieser Schritt kann nicht rückgängig gemacht werden.'))return;if(!confirm('Letzte Sicherheitsabfrage: Daten wirklich vollständig zurücksetzen?'))return;cloud?.disconnect();state=freshState();saveState().then(()=>{toast('Lokale Daten zurückgesetzt');showView('home')})}
 function refreshLocalizedView(){document.documentElement.lang=state.settings.appLanguage==='en'?'en':'de';if(currentView==='home')renderHome();if(currentView==='plans')renderPlans();if(currentView==='exercises')renderExercises();if(currentView==='calendar')renderCalendar();if(currentView==='progress')renderProgress();if(currentView==='history')renderHistory();if(currentView==='workout')renderWorkout();if(currentView==='settings')initSettings();window.IronLogI18n?.translatePage()}
 function bindStatic(){
+ $('#profile-button').onclick=openProfile;
  $('#home-start').onclick=()=>showView('workout');$('#add-plan').onclick=addPlan;$('#add-exercise').onclick=addExercise;
  $('#exercise-search').oninput=renderExercises;$('#exercise-filters').onclick=e=>{const b=e.target.closest('[data-filter]');if(!b)return;exerciseFilter=b.dataset.filter;$$('.filter-chip').forEach(x=>x.classList.toggle('selected',x===b));renderExercises()};
  $('#workout-plan-select').onchange=updateWorkoutDays;$('#workout-day-select').onchange=updateWorkoutDays;$('#begin-workout').onclick=startWorkout;
@@ -561,6 +607,7 @@ function setupTouchReorder(){
 async function init(){
  await loadExerciseNames();state=await loadState();
  cloud=window.createIronCloud?.({
+   onProfile:updateProfile,
    read:()=>JSON.stringify(state),
    ready:async()=>{await saveQueue;return saveOK},
    english:()=>state.settings.appLanguage==='en',

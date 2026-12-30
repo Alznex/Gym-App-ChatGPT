@@ -1,5 +1,5 @@
 'use strict';
-window.createIronCloud = function({read,ready,english,restore}){
+window.createIronCloud = function({read,ready,english,restore,onProfile}){
  const root=document.querySelector('#cloud');
  const {url='',key=''}=window.IRONLOG_CONFIG||{};
  const base=url.trim().replace(/\/$/,'');
@@ -17,7 +17,17 @@ window.createIronCloud = function({read,ready,english,restore}){
  try{if(configured)account=JSON.parse(localStorage.getItem(slot))}catch{}
  const date=value=>new Date(value).toLocaleString(english()?'en-GB':'de-DE');
  const button=(id,label,style='outline')=>'<button type="button" class="btn btn-block btn-'+style+'" data-action="'+id+'" '+(busy?'disabled':'')+'>'+label+'</button>';
+ function profileFrom(user){
+   const meta=user.user_metadata||{};
+   const google=user.identities?.find(i=>i.provider==='google')?.identity_data||{};
+   const values=[meta.full_name,meta.name,google.full_name,google.name];
+   const name=values.find(v=>typeof v==='string'&&v.trim())?.trim()||'';
+   const picture=[meta.avatar_url,meta.picture,google.avatar_url,google.picture].find(v=>
+     typeof v==='string'&&/^https:\/\/lh[0-9]+\.googleusercontent\.com\//i.test(v))||'';
+   return {name,picture};
+ }
  function render(){
+   onProfile?.(account?{email:account.email,name:account.profile?.name,picture:account.profile?.picture}:null);
    let html='<h2>'+t('Cloud-Sicherung','Cloud backup')+'</h2>';
    if(!configured){
      html+='<p class="cloud-note">'+t('Nur lokal · Für die Cloud zuerst Supabase gemäß CLOUD.md einrichten und cloud-config.js ausfüllen.','Local only · Follow CLOUD.md to set up Supabase and fill in cloud-config.js.')+'</p>';
@@ -62,7 +72,7 @@ window.createIronCloud = function({read,ready,english,restore}){
  }
  function session(s,old={}){
    if(!s?.user?.id||!s.access_token||!s.refresh_token||(old.id&&old.id!==s.user.id))throw Error('401');
-   persist({...old,id:s.user.id,email:s.user.email,access:s.access_token,refresh:s.refresh_token,expires:Date.now()+1000*s.expires_in});
+   persist({...old,profile:profileFrom(s.user),id:s.user.id,email:s.user.email,access:s.access_token,refresh:s.refresh_token,expires:Date.now()+1000*s.expires_in});
  }
  function validate(payload){
    const d=JSON.parse(payload);
@@ -83,6 +93,15 @@ window.createIronCloud = function({read,ready,english,restore}){
      const s=await request('/auth/v1/token?grant_type=refresh_token','POST',{refresh_token:old.refresh});
      if(account!==old)return;
      session(s,old);
+   }
+   // Upgrade sessions from 0.3.2 without requiring another sign-in.
+   if(!account.profile){
+     const old=account;
+     try{
+       const user=await request('/auth/v1/user','GET',undefined,old.access);
+       if(account===old&&user.id===old.id)persist({...old,profile:profileFrom(user)});
+     }catch{/* Profile retrieval must not block backup. */}
+     if(!account||account.id!==old.id)return;
    }
    const a=account;
    const filter='user_id=eq.'+encodeURIComponent(a.id);
