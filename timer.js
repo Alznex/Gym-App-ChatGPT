@@ -14,9 +14,24 @@ function stopClock() {
 
 function paintClock() {
   const left = remaining();
-  $('#rest-display').textContent = timerFormat(left);
-  $('#rest-toggle').textContent = deadline ? 'Pause' : left > 0 && state.activeWorkout?.timer?.paused ? 'Weiter' : 'Start';
-  $('#rest-status').textContent = deadline ? 'Pause läuft' : left === 0 ? 'Pause vorbei – weiter geht’s!' : state.activeWorkout?.timer?.paused ? 'Pausiert' : 'Bereit, wenn du es bist.';
+  $('#rest-panel').classList.toggle('expired', left === 0);
+  $('#rest-status').setAttribute?.('role', 'status');
+  if ($('#rest-display').textContent !== timerFormat(left))
+    $('#rest-display').textContent = timerFormat(left);
+  const label = deadline
+    ? 'Pause'
+    : left > 0 && state.activeWorkout?.timer?.paused
+      ? tr('Weiter', 'Resume')
+      : 'Start';
+  if ($('#rest-toggle').textContent !== label) $('#rest-toggle').textContent = label;
+  const status = deadline
+    ? tr('Pause läuft', 'Rest running')
+    : left === 0
+      ? tr('Pause vorbei – weiter geht’s!', 'Rest over — ready!')
+      : state.activeWorkout?.timer?.paused
+        ? tr('Pausiert', 'Paused')
+        : tr('Bereit, wenn du es bist.', 'Ready when you are.');
+  if ($('#rest-status').textContent !== status) $('#rest-status').textContent = status;
 }
 
 function setClock(seconds, running = false, paused = false, end = 0) {

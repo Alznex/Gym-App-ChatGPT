@@ -214,7 +214,7 @@ const extraExercises = [
 
 const seedPlans = [
 {id:'ppl',name:'Push Pull Legs',version:1,active:true,days:[
-{id:'ppl-push',name:'Push',exercises:['ex-1','ex-2','ex-3','ex-15','ex-19','ex-17'].map(id=>({exerciseId:id,sets:3,rest:90}))},
+{id:'ppl-push',name:'Push',exercises:['ex-1','ex-2','ex-3','ex-15','ex-19','ex-20'].map(id=>({exerciseId:id,sets:3,rest:90}))},
 {id:'ppl-pull',name:'Pull',exercises:['ex-7','ex-8','ex-9','ex-11','ex-16','ex-18'].map(id=>({exerciseId:id,sets:3,rest:90}))},
 {id:'ppl-legs',name:'Legs',exercises:['ex-21','ex-22','ex-24','ex-25','ex-27','ex-29'].map(id=>({exerciseId:id,sets:3,rest:120}))}
 ]},

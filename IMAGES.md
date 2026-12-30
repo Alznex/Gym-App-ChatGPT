@@ -1,0 +1,51 @@
+# Übungsbilder · wger
+
+Unveränderte Einzelbilder aus [wger](https://wger.de/). Die Lizenzen gelten jeweils für die verlinkte Datei.
+
+- [Pull-ups](https://wger.de/media/exercise-images/475/b0554016-16fd-4dbe-be47-a2a17d16ae0e.jpg) · Imobard · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/323.jpg 
+- [Incline Bench Press - Dumbbell](https://wger.de/media/exercise-images/16/Incline-press-1.png) · Everkinetic · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · assets/demo/105.png 
+- [Bench Press](https://wger.de/media/exercise-images/192/Bench-press-1.png) · Everkinetic · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · assets/demo/68.png 
+- [Butterfly](https://wger.de/media/exercise-images/98/Butterfly-machine-2.png) · Everkinetic · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · assets/demo/111.png 
+- [Bent Over Rowing](https://wger.de/media/exercise-images/109/Barbell-rear-delt-row-1.png) · Everkinetic · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · assets/demo/84.png 
+- [Shoulder Press, on Machine](https://wger.de/media/exercise-images/53/Shoulder-press-machine-2.png) · wger.de · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · assets/demo/195.png 
+- [Bent Over Dumbbell Rows (Single Arm)](https://wger.de/media/exercise-images/81/a751a438-ae2d-4751-8d61-cef0e9292174.png) · Franpol · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/410.png 
+- [Seated Cable Row](https://wger.de/media/exercise-images/1117/2555c4c3-a84d-47db-b83b-cbf721f12e45.png) · Franpol · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/370.png 
+- [Hammer Curls](https://wger.de/media/exercise-images/86/Bicep-hammer-curl-1.png) · Everkinetic · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · assets/demo/47.png 
+- [Lateral Raises](https://wger.de/media/exercise-images/148/lateral-dumbbell-raises-large-2.png) · Everkinetic · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · assets/demo/177.png 
+- [Shoulder Press, Dumbbells](https://wger.de/media/exercise-images/123/dumbbell-shoulder-press-large-1.png) · Everkinetic · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · assets/demo/173.png 
+- [Standing Calf Raises](https://wger.de/media/exercise-images/622/9a429bd0-afd3-4ad0-8043-e9beec901c81.jpeg) · clafal · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/437.jpeg 
+- [Leg Curls (sitting)](https://wger.de/media/exercise-images/366/f6f9b3c7-0039-4e59-b764-571d290e72ec.webp) · gustavo5 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/749.webp 
+- [Hip Thrust](https://wger.de/media/exercise-images/294/dadbda04-7720-4f0f-8dd6-2d6c919bf875.webp) · gustavo5 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/747.webp 
+- [Leg Extension](https://wger.de/media/exercise-images/369/3f31c84f-a6d9-4476-924e-c3766f006798.webp) · gustavo5 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/750.webp 
+- [Leg Curls (laying)](https://wger.de/media/exercise-images/365/ee228556-1fc1-4c0b-8b85-839d24e2675e.webp) · gustavo5 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/746.webp 
+- [Smith machine squat](https://wger.de/media/exercise-images/1747/af9647dd-04ec-4adf-9c07-4e33edb77277.jpg) · wger · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/609.jpg 
+- [Dips](https://wger.de/media/exercise-images/194/34600351-8b0b-4cb0-8daa-583537be15b0.png) · cshep442 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/211.png 
+- [Plank](https://wger.de/media/exercise-images/458/b7bd9c28-9f1d-4647-bd17-ab6a3adf5770.png) · utkb · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/346.png 
+- [Front Squats](https://wger.de/media/exercise-images/191/Front-squat-1-857x1024.png) · Everkinetic · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · assets/demo/149.png 
+- [Deadlifts](https://wger.de/media/exercise-images/184/1709c405-620a-4d07-9658-fade2b66a2df.jpeg) · philip · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/332.jpeg 
+- [Close-grip Lat Pull Down](https://wger.de/media/exercise-images/158/0d51a0f2-622f-434b-beb8-1a003c54712a.png) · Franpol · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/391.png 
+- [Hyperextensions](https://wger.de/media/exercise-images/301/b5007ea0-4544-4c26-b34a-96d987c7c0cd.webp) · gustavo5 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/748.webp 
+- [Preacher Curls](https://wger.de/media/exercise-images/193/Preacher-curl-3-1.png) · Everkinetic · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · assets/demo/93.png 
+- [Machine Hip Abduction](https://wger.de/media/exercise-images/1748/923a3ff7-c269-49bd-9f03-697151a40f06.jpg) · wger · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/610.jpg 
+- [Rowing, T-bar](https://wger.de/media/exercise-images/106/T-bar-row-1.png) · Everkinetic · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · assets/demo/77.png 
+- [Bench Press Narrow Grip](https://wger.de/media/exercise-images/88/Narrow-grip-bench-press-1.png) · Everkinetic · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · assets/demo/15.png 
+- [Neutral-grip chest pulldown](https://wger.de/media/exercise-images/1136/5778a8e9-c606-4843-89c8-9d9469eeb6e4.PNG) · Franpol · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/402.PNG 
+- [Cable Rear Delt Fly](https://wger.de/media/exercise-images/822/74affc0d-03b6-4f33-b5f4-a822a2615f68.png) · cshep442 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/216.png 
+- [Calf Press Using Leg Press Machine](https://wger.de/media/exercise-images/146/8b284904-d072-4381-a256-4c81d8fd9c1f.png) · wger · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/562.png 
+- [Russian Twist](https://wger.de/media/exercise-images/1193/70ca5d80-3847-4a8c-8882-c6e9e485e29e.png) · lion · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/426.png 
+- [Front Raises](https://wger.de/media/exercise-images/256/b7def5bc-2352-499b-b9e5-fff741003831.png) · philip · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/337.png 
+- [Weighted push-ups](https://wger.de/media/exercise-images/1902/d0c3f170-543c-4be4-bc70-5c6dc606406c.png) · nishant0712 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/651.png 
+- [Hammerstrength Decline Chest Press](https://wger.de/media/exercise-images/1831/2d9d509f-707b-4132-961e-91a2459ca198.jpg) · hans · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/620.jpg 
+- [Cable Front Raise with a small bar](https://wger.de/media/exercise-images/1745/9c92843a-6b90-428b-a868-9af4b11bad38.jpg) · wger · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/607.jpg 
+- [Decline Bench Press Barbell](https://wger.de/media/exercise-images/100/Decline-bench-press-1.png) · Everkinetic · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · assets/demo/115.png 
+- [Pallof Press](https://wger.de/media/exercise-images/1194/074e1766-4208-4a67-a211-9721772d99b0.png) · prevail90 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/427.png 
+- [Benchpress Dumbbells](https://wger.de/media/exercise-images/97/Dumbbell-bench-press-1.png) · Everkinetic · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · assets/demo/113.png 
+- [Fly With Dumbbells](https://wger.de/media/exercise-images/238/2fc242d3-5bdd-4f97-99bd-678adb8c96fc.png) · cshep442 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/212.png 
+- [Straight-Arm Pulldown (Cable)](https://wger.de/media/exercise-images/1726/2e7e541b-5f55-405a-ae78-3e71b3f42db4.png) · barry · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/599.png 
+- [Shrugs, Barbells](https://wger.de/media/exercise-images/150/Barbell-shrugs-1.png) · Everkinetic · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · assets/demo/43.png 
+- [Shrugs, Dumbbells](https://wger.de/media/exercise-images/151/Dumbbell-shrugs-2.png) · Everkinetic · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · assets/demo/39.png 
+- [Dumbbell Lunges Walking](https://wger.de/media/exercise-images/113/Walking-lunges-1.png) · Everkinetic · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · assets/demo/121.png 
+- [Close-grip Press-ups](https://wger.de/media/exercise-images/1086/b2ee8d9b-0480-4992-8494-c223b37c2696.jpg) · philip · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/326.jpg 
+- [Dumbbell Goblet Squat](https://wger.de/media/exercise-images/203/1c052351-2af0-4227-aeb0-244008e4b0a8.jpeg) · philip · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/328.jpeg 
+- [Chin Up](https://wger.de/media/exercise-images/152/6c1a7459-266d-491a-bd50-7cbaea2bc771.png) · Everkinetic · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · assets/demo/73.png 
+- [Inverted Rows](https://wger.de/media/exercise-images/1198/864906ac-4ac7-4e52-a886-c6bb97950a9f.jpg) · Gavru · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · assets/demo/428.jpg 
