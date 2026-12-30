@@ -1,4 +1,4 @@
-# IronLog 0.4.0 auf GitHub Pages mit Supabase
+# IronLog 0.4.1 auf GitHub Pages mit Supabase
 
 Du kannst die App ohne Cloud weiterverwenden. Vor dem Update auf dem iPhone in **Einstellungen → Datensicherung → Lokales Backup exportieren** eine JSON-Datei sichern. Die installierte App und ihre Website-Daten behalten.
 
@@ -38,7 +38,7 @@ Speichere die Änderungen. Nutze beim Test exakt diese URL. Der Google-Login ver
 
 Ersetze am bisherigen Speicherort die Dateien durch den Inhalt von `ironlog-gym-app`. Die index.html bleibt auf derselben Ebene wie bisher. Nimm die neuen Dateien cloud.js und cloud-config.js mit. Die Ordner tests sowie SQL und Anleitung brauchst du auf dem Server nicht. Behalte deine ausgefüllte cloud-config.js bei späteren Updates.
 
-Öffne IronLog online, schließe die App vollständig und öffne sie erneut. Unter **Einstellungen → Über IronLog** sollte 0.4.0 stehen. Wenn die alte Version erscheint, prüfe die GitHub-Pages-Veröffentlichung und lade erneut. Website-Daten nicht löschen. Nutze auf dem iPhone dieselbe installierte App, in der deine Trainings zu sehen sind.
+Öffne IronLog online, schließe die App vollständig und öffne sie erneut. Unter **Einstellungen → Über IronLog** sollte 0.4.1 stehen. Wenn die alte Version erscheint, prüfe die GitHub-Pages-Veröffentlichung und lade erneut. Website-Daten nicht löschen. Nutze auf dem iPhone dieselbe installierte App, in der deine Trainings zu sehen sind.
 
 ## Erste Sicherung und Funktionstest
 
@@ -47,9 +47,9 @@ Ersetze am bisherigen Speicherort die Dateien durch den Inhalt von `ironlog-gym-
 3. Ändere offline z. B. die Pausenzeit. Gehe wieder online und lass die App geöffnet. Prüfe den neuen Zeitpunkt des Abgleichs. Bei Bedarf **Jetzt abgleichen** wählen.
 4. Zum Gegencheck öffne die gleiche Adresse in einem zweiten Browser und melde dich mit demselben Google-Konto an. Wähle auf dem leeren Gerät **Cloud → Gerät wiederherstellen**. Prüfe Historie und Pausenzeit.
 
-## Abgleich in 0.4.0
+## Abgleich in 0.4.1
 
-Lokale Profile bleiben je Google-Benutzer und für Gäste getrennt. Wer sich abmeldet, sieht das Gastprofil. Das ist keine Verschlüsselung des Geräts. Lokale Daten bleiben im Browser erhalten. Das gilt auch für alte 0.3.3-Kopien. Am besten nur auf eigenen Geräten verwenden. Eine Sitzung wird lokal gespeichert und ist nicht im Trainingsexport enthalten.
+Lokale Profile bleiben je Google-Benutzer und für Gäste getrennt. Wer sich abmeldet, sieht das Gastprofil. Ab 0.4.1 fordert IronLog bei jeder neuen Google-Anmeldung die Kontoauswahl an. Das ist keine Verschlüsselung des Geräts. Lokale Daten bleiben im Browser erhalten. Das gilt auch für alte 0.3.3-Kopien. Am besten nur auf eigenen Geräten verwenden. Eine Sitzung wird lokal gespeichert und ist nicht im Trainingsexport enthalten.
 
 Die App speichert zuerst lokal und prüft beim Öffnen, bei Rückkehr zur App, nach Änderungen und bei wiederhergestellter Internetverbindung den Serverstand. Ein Abgleich im Hintergrund bei geschlossener App ist nicht garantiert. Bei bekannter Revision genügen zunächst Metadaten. Unveränderte Stände werden nicht erneut hochgeladen. Bei Änderungen wird ein kompakter Gesamtstand ohne den eingebauten Übungskatalog übertragen. Das bestehende Limit von 8 MiB je Cloud-Stand gilt weiterhin. Projektadministratoren können die Daten lesen.
 

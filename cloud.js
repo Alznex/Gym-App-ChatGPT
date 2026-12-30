@@ -77,6 +77,7 @@ window.createIronCloud = function ({
         }
       }
       if (remote?.revision) html += button('previous', t('Vorherigen Cloud-Stand exportieren', 'Export previous cloud copy'));
+      html += '<p class="small muted">' + t('Beim Abmelden wechselst du ins Gastprofil. Deine Trainings bleiben lokal im bisherigen Profil. Beim nächsten Login kannst du ein anderes Google-Konto wählen.', 'Signing out opens the guest profile. Your workouts stay on this device in your current profile. You can choose a different Google account at the next sign-in.') + '</p>';
       html += button('logout', t('Abmelden', 'Sign out'));
     }
     root.innerHTML = html;
@@ -292,6 +293,7 @@ window.createIronCloud = function ({
     const challenge = encode(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier)));
     const dest = new URL(base + '/auth/v1/authorize');
     dest.searchParams.set('provider', 'google');
+    dest.searchParams.set('prompt', 'select_account');
     dest.searchParams.set('redirect_to', redirect);
     dest.searchParams.set('code_challenge', challenge);
     dest.searchParams.set('code_challenge_method', 's256');

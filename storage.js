@@ -102,6 +102,10 @@ function freezeTab() {
   $('#reload-required').hidden = false;
   $('#reload-now').onclick = () => location.reload();
 }
+// A page restored from the back-forward cache may have missed a profile switch.
+window.addEventListener('pageshow', event => {
+  if (event.persisted && scope && owner() !== scope) location.reload();
+});
 window.addEventListener('storage', e => {
   if (scope && (e.key === null || e.key === authKey && owner() !== scope || e.key === recordKey() + ':signal' && Number(e.newValue) > revision)) freezeTab();
 });

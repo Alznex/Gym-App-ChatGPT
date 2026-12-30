@@ -3,6 +3,7 @@
   'use strict';
 
   const en = {
+  "Google-Konto bei jeder Anmeldung auswählen.": "Choose a Google account every time you sign in.",
     "Mein Profil": "My profile",
     "Google-Profil mit Foto oder Initialen. Über das IronLog-Logo geht es zur Startseite.": "Google profile with photo or initials. Tap the IronLog logo to go home.",
     "Google-Anmeldung für die Cloud-Sicherung.": "Google sign-in for cloud backups.",

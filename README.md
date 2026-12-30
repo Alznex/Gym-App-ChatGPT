@@ -1,12 +1,18 @@
-# IronLog 0.4.0
+# IronLog 0.4.1
+
+## Update von 0.4.0
+
+Den Ordnerinhalt am bisherigen Pfad veröffentlichen. Die App online öffnen, vollständig schließen und erneut öffnen. Die lokalen Profile und die Supabase-Konfiguration bleiben erhalten. Keine Website-Daten löschen.
+
+Unter **Einstellungen → Cloud-Sicherung → Abmelden** ins Gastprofil wechseln. Bei **Mit Google anmelden** fordert IronLog jetzt die Kontoauswahl an. Um zum bisherigen Profil zurückzukehren, erneut abmelden und das ursprüngliche Google-Konto wählen.
 
 ## Update von 0.3.3
 
 1. Auf dem bisherigen Gerät unter **Einstellungen → Datensicherung** ein JSON-Backup exportieren. Überprüfe, dass die Historie zu deinem Google-Konto gehört. Alte Versionen hatten nur einen gemeinsamen Gerätestand. Eine automatische Zuordnung einzelner Trainings zu früheren Konten ist daher nicht möglich.
 2. Andere IronLog-Tabs schließen, Training möglichst beenden und vor dem Wechsel den letzten Abgleich prüfen. Die installierte App und die Website-Daten behalten.
 3. Den gesamten Inhalt des entpackten Ordners ironlog-gym-app am bisherigen GitHub-Pages-Pfad veröffentlichen. Die index.html bleibt auf derselben Ebene. Alle neuen JS-Dateien, die XML-Datei, Manifest, Styles und assets werden benötigt. cloud-config.js enthält die bisherigen öffentlichen Projektwerte. SQL nicht erneut ausführen.
-4. App online öffnen, vollständig schließen und wieder öffnen. Unter **Einstellungen → Über IronLog** auf 0.4.0 prüfen. Alle weiteren Geräte vor dem nächsten Abgleich aktualisieren.
-5. Beim ersten Start von 0.4.0 auf jedem Gerät wird der bisherige Stand dem dort angemeldeten Konto zugeordnet, ohne Anmeldung dem Gastprofil. Bei Gastdaten das exportierte Backup nach dem Anmelden nur in ein leeres Profil importieren. Ein Import ersetzt den gewählten lokalen Stand. Vorhandene Stände auf beiden Seiten vor manueller Auswahl sichern.
+4. App online öffnen, vollständig schließen und wieder öffnen. Unter **Einstellungen → Über IronLog** auf 0.4.1 prüfen. Alle weiteren Geräte vor dem nächsten Abgleich aktualisieren.
+5. Beim ersten Start ab 0.4.0 auf jedem Gerät wird der bisherige Stand dem dort angemeldeten Konto zugeordnet, ohne Anmeldung dem Gastprofil. Bei Gastdaten das exportierte Backup nach dem Anmelden nur in ein leeres Profil importieren. Ein Import ersetzt den gewählten lokalen Stand. Vorhandene Stände auf beiden Seiten vor manueller Auswahl sichern.
 6. Unter **Einstellungen → Datensicherung → Lokale Sicherungen** lässt sich der ursprüngliche Gerätestand exportieren. Er bleibt zusätzlich zur aktuellen Fassung erhalten. Der ursprüngliche Stand kann mit 0.3.3 geöffnet werden. Für 0.4.0 gilt das neue Datenformat 3. Keine neueren Backups mit alten App-Versionen öffnen.
 
 ## Zählweise

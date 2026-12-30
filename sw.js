@@ -1,11 +1,11 @@
-const CACHE = 'ironlog-v4-0';
+const CACHE = 'ironlog-v4-1';
 const ASSETS = ['./', './index.html', './styles.css', './i18n.js', './cloud-config.js', './cloud.js', './catalog.js', './model.js', './core.js', './storage.js', './profile.js', './plans.js', './exercises.js', './timer.js', './workout.js', './calendar.js', './statistics.js', './app.js', './exercise-names.xml', './manifest.webmanifest', './assets/icon.svg', './assets/icon-192.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)));
   self.skipWaiting();
 });
 self.addEventListener('activate', event => {
-  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => ['ironlog-v1', 'ironlog-v2', 'ironlog-v2-1', 'ironlog-v2-2', 'ironlog-v2-3', 'ironlog-v2-4', 'ironlog-v3-0', 'ironlog-v3-1', 'ironlog-v3-2', 'ironlog-v3-3'].includes(k)).map(k => caches.delete(k)))));
+  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => ['ironlog-v1', 'ironlog-v2', 'ironlog-v2-1', 'ironlog-v2-2', 'ironlog-v2-3', 'ironlog-v2-4', 'ironlog-v3-0', 'ironlog-v3-1', 'ironlog-v3-2', 'ironlog-v3-3', 'ironlog-v4-0'].includes(k)).map(k => caches.delete(k)))));
   self.clients.claim();
 });
 self.addEventListener('fetch', event => {
