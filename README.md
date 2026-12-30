@@ -1,4 +1,4 @@
-# IronLog – Gym Tracker (Version 0.2.2)
+# IronLog – Gym Tracker (Version 0.2.4)
 
 Mobile-first, offline-first Workout-Tracker als statische PWA für GitHub Pages.
 
@@ -36,7 +36,7 @@ Die Cloud wird bewusst nicht vorgetäuscht. Für Supabase werden später benöti
 
 **Wichtig:** Niemals den `service_role`-Key in den Frontend-Code eintragen. Nur den öffentlichen anon/publishable key verwenden und RLS korrekt konfigurieren.
 
-## Version 0.2.2 – Änderungen
+## Bisherige Änderungen
 - Übungsdatenbank deutlich erweitert: Hammer Strength Plate-Loaded/MTS/Select sowie Maschinen, Kabel, Freihantel und Bodyweight.
 - Trainingsplan-Editor speichert nur Sätze und Pausenzeit; Wiederholungen und Gewicht werden im Workout je Satz erfasst.
 - Hell-/Dunkelmodus, Wochen-/Monatskalender, Profilfilter in der Historie und Wiederholungsdiagramm ergänzt.
@@ -48,3 +48,17 @@ Die Cloud wird bewusst nicht vorgetäuscht. Für Supabase werden später benöti
 - Cloud-Login, Sync und Cloud-Notfallwiederherstellung sind noch nicht aktiv. Dafür brauche ich deine Supabase-Projekt-URL und den öffentlichen anon/publishable Key; der Service-Role-Key gehört niemals in die App.
 - Die UI ist noch nicht vollständig übersetzt und Übungsbilder fehlen.
 - Mehrgeräte-Konfliktauflösung und echte iPhone-/Android-Gerätetests stehen noch aus.
+
+
+## Version 0.2.3 – Sprache und Übungsbibliothek
+
+- Übungsbibliothek als eigener Punkt in der unteren Navigation.
+- Vollständige App-Sprachwahl Deutsch/Englisch unabhängig von der Übungsnamenssprache.
+- Übungsnamen separat in `exercise-names.xml` gepflegt (200 Seed-Übungen mit DE/EN-Namen).
+- Gewichtseinheit kg/lb unabhängig von der App-Sprache; Gewichte werden weiterhin intern in kg gespeichert.
+- XML-Datei und Übersetzungsmodul werden vom Service Worker offline zwischengespeichert.
+
+## Version 0.2.4
+- Die Statistik zählt neue persönliche Gewichtsrekorde im gewählten Zeitraum. Ältere Leistungen bleiben Vergleichsbasis. Nicht abgehakte Vorschläge und Sätze ohne Wiederholungen zählen nicht. Alte Einträge ohne Status gelten als absolviert.
+- Kompaktere mobile Navigation und Kopfzeile, angepasste Statusleiste und Kontraste im Dunkelmodus.
+- Unter Einstellungen → Über IronLog steht der Versionsverlauf ab 0.2.3.
