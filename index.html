@@ -2,6 +2,7 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
+  <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f5f3f8">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -149,13 +150,14 @@
           <button class="btn btn-danger-outline btn-block" id="reset-data">Lokale Daten zurücksetzen</button>
         </div>
         <div class="panel settings-group">
-          <h2>Cloud-Synchronisierung</h2><span class="pill pill-warning">Noch nicht verbunden</span>
-          <p class="muted small">Die erste Version arbeitet vollständig lokal und offline. Supabase-Login und Synchronisierung werden in einem späteren Schritt ergänzt. Es gibt deshalb noch keinen Cloud-Überschreiben-Button, der nur so tun würde, als wäre er echt.</p>
-          <div class="cloud-note">🔒 Niemals einen Supabase-Service-Role-Key in diese Webseite eintragen. Später verwenden wir ausschließlich den öffentlichen Anon-Key mit aktivierten Row-Level-Security-Regeln.</div>
+          <div id="cloud" data-no-translate></div>
         </div>
         <div class="panel settings-group">
-          <h2>Über IronLog</h2><p class="muted small">Version 0.2.4 · Offline-first Workout Tracker</p><details class="changes">
+          <h2>Über IronLog</h2><p class="muted small">Version 0.3.2 · Offline-first Workout Tracker</p><details class="changes">
             <summary>Versionsverlauf</summary>
+            <strong>0.3.2</strong><p>Google-Anmeldung für die Cloud-Sicherung.</p>
+            <strong>0.3.1</strong><p>IronLog-Projekt verbunden und Zugriffsrechte für private Sicherungen eingerichtet.</p>
+            <strong>0.3.0</strong><p>Optionale Supabase-Cloud mit E-Mail-Code, automatischer Sicherung und Wiederherstellung.</p>
             <strong>0.2.4</strong><p>Bestleistungen nach Zeitraum, bessere Lesbarkeit im Dunkelmodus und kompaktere Leisten auf dem iPhone.</p>
             <strong>0.2.3</strong><p>Übungen direkt im Menü, getrennte Sprachen für App und Übungen sowie unabhängige Wahl von kg oder lb.</p>
           </details><p class="muted small">Tipp: Auf dem iPhone in Safari öffnen → Teilen → „Zum Home-Bildschirm“.</p>
@@ -175,6 +177,8 @@
   <div id="modal-root"></div>
   <div id="toast-root" aria-live="polite"></div>
   <script src="./i18n.js"></script>
+  <script src="./cloud-config.js"></script>
+  <script src="./cloud.js"></script>
   <script src="./app.js"></script>
 </body>
 </html>

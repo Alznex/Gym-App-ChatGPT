@@ -52,3 +52,12 @@ input,select,textarea,.field,.set-input,.search-wrap input{font-size:16px}
 @media(display-mode:standalone){
  :root:not([data-theme="dark"]) .topbar:before{content:"";position:absolute;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#25212f}
 }
+
+#cloud{overflow-wrap:anywhere}
+#cloud .cloud-note{margin:12px 0;line-height:1.55}
+#cloud .field{margin:6px 0 10px;width:100%;font-size:16px}
+#cloud .btn{white-space:normal;height:auto;min-height:44px;padding:12px}
+#cloud .btn:disabled{opacity:.55}
+#cloud summary{cursor:pointer;padding:14px 0;font-weight:700}
+#cloud .cloud-error{border-left:4px solid #d98440}
+#cloud p{line-height:1.5}

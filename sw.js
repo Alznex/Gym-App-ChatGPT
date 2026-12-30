@@ -1,12 +1,25 @@
-const CACHE='ironlog-v2-4';
-const ASSETS=['./','./index.html','./styles.css','./app.js','./i18n.js','./exercise-names.xml','./manifest.webmanifest','./assets/icon.svg','./assets/icon-192.png'];
+const CACHE='ironlog-v3-2';
+const ASSETS=['./','./index.html','./styles.css','./cloud-config.js','./cloud.js','./app.js','./i18n.js','./exercise-names.xml','./manifest.webmanifest','./assets/icon.svg','./assets/icon-192.png'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)));self.skipWaiting()});
-self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>['ironlog-v1','ironlog-v2','ironlog-v2-1','ironlog-v2-2','ironlog-v2-3'].includes(k)).map(k=>caches.delete(k)))));self.clients.claim()});
+self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>['ironlog-v1','ironlog-v2','ironlog-v2-1','ironlog-v2-2','ironlog-v2-3','ironlog-v2-4','ironlog-v3-0','ironlog-v3-1'].includes(k)).map(k=>caches.delete(k)))));self.clients.claim()});
 self.addEventListener('fetch',event=>{
   const req=event.request;
   if(req.method!=='GET')return;
   const url=new URL(req.url);
   if(url.origin!==location.origin)return;
+  if(url.searchParams.has('code')||url.searchParams.has('error')){
+    event.respondWith(caches.open(CACHE).then(c=>c.match('./index.html')).then(r=>r||fetch(req,{cache:'no-store'})));
+    return;
+  }
+  if(url.pathname.endsWith('/cloud-config.js')){
+    event.respondWith(fetch(req,{cache:'no-cache'}).then(async r=>{
+      if(!r.ok)throw Error('config');
+      const cache=await caches.open(CACHE);
+      await cache.put(req,r.clone());
+      return r;
+    }).catch(()=>caches.match(req)));
+    return;
+  }
   event.respondWith(caches.match(req).then(cached=>cached||fetch(req).then(res=>{
     if(res.ok){const copy=res.clone();caches.open(CACHE).then(c=>c.put(req,copy))}
     return res;

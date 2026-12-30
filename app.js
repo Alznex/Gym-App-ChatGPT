@@ -1,4 +1,4 @@
-/* IronLog 0.2.4 – local-first workout tracker */
+/* IronLog 0.3.2 – local-first workout tracker */
 (() => {
 'use strict';
 const $ = s => document.querySelector(s);
@@ -254,15 +254,16 @@ async function loadState(){
  return freshState();
 }
 function normalizeState(s){const f=freshState();const existing=Array.isArray(s.exercises)?s.exercises:[];const known=new Set(existing.map(e=>e.id));const out={...f,...s,settings:{...f.settings,...(s.settings||{}),appLanguage:s.settings?.appLanguage||'de',exerciseLanguage:s.settings?.exerciseLanguage||s.settings?.language||'de'},exercises:[...existing,...f.exercises.filter(e=>!known.has(e.id))],plans:Array.isArray(s.plans)?s.plans:f.plans,sessions:Array.isArray(s.sessions)?s.sessions:[],bodyEntries:Array.isArray(s.bodyEntries)?s.bodyEntries:[]};out.schema=2;out.plans.forEach(p=>{p.lineageId=p.lineageId||p.id;(p.days||[]).forEach(d=>(d.exercises||[]).forEach(x=>{delete x.reps;x.sets=Math.max(1,Number(x.sets)||3);x.rest=Math.max(0,Number(x.rest)||out.settings.defaultRest)}))});const active=out.plans.filter(p=>p.active).sort((a,b)=>Number(b.version||1)-Number(a.version||1))[0];out.plans.forEach(p=>p.active=!!active&&p.id===active.id);return out}
-let saveQueue=Promise.resolve();
+let cloud, saveOK=true, saveQueue=Promise.resolve();
 function saveState(){
  $('#save-status').innerHTML='<i style="background:#d69b36"></i> Speichert…';
  const snapshot=JSON.stringify(state);
  saveQueue=saveQueue.then(async()=>{
    if(db){await new Promise((resolve,reject)=>{const tx=db.transaction('state','readwrite');tx.objectStore('state').put(JSON.parse(snapshot),'main');tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)})}
-   try{localStorage.setItem('ironlog-state',snapshot)}catch(e){console.warn('localStorage-Fallback fehlgeschlagen',e)}
+   try{localStorage.setItem('ironlog-state',snapshot)}catch(e){if(!db)throw e;console.warn('localStorage-Fallback fehlgeschlagen',e)}
    $('#save-status').innerHTML='<i></i> Lokal gespeichert';
- }).catch(e=>{console.error(e);$('#save-status').textContent='Speicherfehler'});
+   saveOK=true;cloud?.saved(snapshot);return true;
+ }).catch(e=>{saveOK=false;console.error(e);$('#save-status').textContent='Speicherfehler'});
  return saveQueue;
 }
 function toast(msg){const root=$('#toast-root');root.innerHTML=`<div class="toast">${esc(msg)}</div>`;setTimeout(()=>root.innerHTML='',2400)}
@@ -527,8 +528,8 @@ function addBodyEntry(){
 function openModal(html){$('#modal-root').innerHTML=`<div class="modal-backdrop"><div class="modal" role="dialog" aria-modal="true">${html}</div></div>`;$('#modal-root').querySelector('.modal-backdrop').addEventListener('click',e=>{if(e.target.classList.contains('modal-backdrop'))closeModal()})}
 function closeModal(){$('#modal-root').innerHTML=''}
 function exportData(){const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=`ironlog-backup-${todayISO()}.json`;a.click();URL.revokeObjectURL(url);toast('Backup exportiert')}
-function importData(file){if(!file)return;const reader=new FileReader();reader.onload=async()=>{try{const parsed=JSON.parse(reader.result);if(!parsed||!Array.isArray(parsed.sessions)||!Array.isArray(parsed.plans)||!Array.isArray(parsed.exercises))throw new Error('Ungültiges Backup');if(!confirm('Das Backup ersetzt alle aktuell lokalen Daten. Vorher am besten ein Backup exportieren. Fortfahren?'))return;state=normalizeState(parsed);await saveState();toast('Backup importiert');showView('home')}catch(e){alert('Import fehlgeschlagen: '+e.message)}};reader.readAsText(file)}
-function resetData(){if(!confirm('Wirklich alle lokalen IronLog-Daten löschen? Dieser Schritt kann nicht rückgängig gemacht werden.'))return;if(!confirm('Letzte Sicherheitsabfrage: Daten wirklich vollständig zurücksetzen?'))return;state=freshState();saveState().then(()=>{toast('Lokale Daten zurückgesetzt');showView('home')})}
+function importData(file){if(!file)return;const reader=new FileReader();reader.onload=async()=>{try{const parsed=JSON.parse(reader.result);if(!parsed||!Array.isArray(parsed.sessions)||!Array.isArray(parsed.plans)||!Array.isArray(parsed.exercises))throw new Error('Ungültiges Backup');if(!confirm('Das Backup ersetzt alle aktuell lokalen Daten. Vorher am besten ein Backup exportieren. Fortfahren?'))return;cloud?.disconnect();state=normalizeState(parsed);await saveState();toast('Backup importiert');showView('home')}catch(e){alert('Import fehlgeschlagen: '+e.message)}};reader.readAsText(file)}
+function resetData(){if(!confirm('Wirklich alle lokalen IronLog-Daten löschen? Dieser Schritt kann nicht rückgängig gemacht werden.'))return;if(!confirm('Letzte Sicherheitsabfrage: Daten wirklich vollständig zurücksetzen?'))return;cloud?.disconnect();state=freshState();saveState().then(()=>{toast('Lokale Daten zurückgesetzt');showView('home')})}
 function refreshLocalizedView(){document.documentElement.lang=state.settings.appLanguage==='en'?'en':'de';if(currentView==='home')renderHome();if(currentView==='plans')renderPlans();if(currentView==='exercises')renderExercises();if(currentView==='calendar')renderCalendar();if(currentView==='progress')renderProgress();if(currentView==='history')renderHistory();if(currentView==='workout')renderWorkout();if(currentView==='settings')initSettings();window.IronLogI18n?.translatePage()}
 function bindStatic(){
  $('#home-start').onclick=()=>showView('workout');$('#add-plan').onclick=addPlan;$('#add-exercise').onclick=addExercise;
@@ -552,16 +553,28 @@ function applyTheme(theme){
  root.dataset.theme=theme;
  document.querySelector('meta[name="theme-color"]').content=getComputedStyle(root).getPropertyValue('--chrome').trim();
 }
-function initSettings(){const theme=state.settings.theme||'light';document.documentElement.lang=state.settings.appLanguage==='en'?'en':'de';const description=document.querySelector('meta[name="description"]');if(description)description.content=state.settings.appLanguage==='en'?'Your personal workout tracker. Offline, fast and clear.':'Dein persönlicher Workout-Tracker. Offline, schnell und übersichtlich.';applyTheme(theme);if($('#theme-select'))$('#theme-select').value=theme;if($('#calendar-mode'))$('#calendar-mode').value=state.settings.calendarMode||'month';if($('#language-select'))$('#language-select').value=state.settings.appLanguage||'de';if($('#exercise-language-select'))$('#exercise-language-select').value=state.settings.exerciseLanguage||state.settings.language||'de';if($('#unit-select'))$('#unit-select').value=state.settings.unit;if($('#default-rest'))$('#default-rest').value=String(state.settings.defaultRest)}
+function initSettings(){cloud?.render();const theme=state.settings.theme||'light';document.documentElement.lang=state.settings.appLanguage==='en'?'en':'de';const description=document.querySelector('meta[name="description"]');if(description)description.content=state.settings.appLanguage==='en'?'Your personal workout tracker. Offline, fast and clear.':'Dein persönlicher Workout-Tracker. Offline, schnell und übersichtlich.';applyTheme(theme);if($('#theme-select'))$('#theme-select').value=theme;if($('#calendar-mode'))$('#calendar-mode').value=state.settings.calendarMode||'month';if($('#language-select'))$('#language-select').value=state.settings.appLanguage||'de';if($('#exercise-language-select'))$('#exercise-language-select').value=state.settings.exerciseLanguage||state.settings.language||'de';if($('#unit-select'))$('#unit-select').value=state.settings.unit;if($('#default-rest'))$('#default-rest').value=String(state.settings.defaultRest)}
 function setupTouchReorder(){
  document.addEventListener('pointermove',e=>{if(!dragId||e.pointerType!=='touch')return;const target=document.elementFromPoint(e.clientX,e.clientY)?.closest('.active-exercise');$$('.active-exercise').forEach(c=>c.classList.remove('drop-target'));dropTargetId=target?.dataset.activeEx||null;if(target&&dropTargetId!==dragId)target.classList.add('drop-target')});
  document.addEventListener('pointerup',e=>{if(e.pointerType!=='touch'||!dragId)return;const from=dragId,to=dropTargetId;dragId=null;dropTargetId=null;$$('.active-exercise').forEach(c=>c.classList.remove('dragging','drop-target'));if(from&&to&&from!==to){const arr=state.activeWorkout?.exercises;if(!arr)return;const a=arr.findIndex(x=>x.id===from),b=arr.findIndex(x=>x.id===to);if(a>=0&&b>=0){const [item]=arr.splice(a,1);arr.splice(b,0,item);saveState();renderWorkout()}}});
 }
 async function init(){
- await loadExerciseNames();state=await loadState();if(!state.plans.length)state.plans=seedPlans;
+ await loadExerciseNames();state=await loadState();
+ cloud=window.createIronCloud?.({
+   read:()=>JSON.stringify(state),
+   ready:async()=>{await saveQueue;return saveOK},
+   english:()=>state.settings.appLanguage==='en',
+   restore:async data=>{
+     const prior=state;
+     state=normalizeState(data);
+     if(!await saveState()){state=prior;throw Error('storage')}
+     location.reload();
+   }
+ });
  bindStatic();navSetup();initSettings();setupTouchReorder();
  if('serviceWorker'in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(e=>console.warn('SW registration',e));
- if(state.activeWorkout){restRemaining=Number(state.settings.defaultRest)||90;showView('workout')}else showView('home');
+ if(cloud?.callback)showView('settings');
+ else if(state.activeWorkout){restRemaining=Number(state.settings.defaultRest)||90;showView('workout')}else showView('home');
  const translationObserver=new MutationObserver(()=>window.IronLogI18n?.translatePage());translationObserver.observe(document.body,{childList:true,subtree:true});
  window.addEventListener('resize',()=>{if(currentView==='progress')renderProgress()});
 }

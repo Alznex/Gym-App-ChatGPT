@@ -1,4 +1,4 @@
-# IronLog – Gym Tracker (Version 0.2.4)
+# IronLog – Gym Tracker (Version 0.3.2)
 
 Mobile-first, offline-first Workout-Tracker als statische PWA für GitHub Pages.
 
@@ -15,26 +15,21 @@ Mobile-first, offline-first Workout-Tracker als statische PWA für GitHub Pages.
 - Mehrere Trainingsprofile verwalten, global genau ein aktiver Plan (oder bewusst keiner), aktive Pläne deaktivieren und komplette Planfamilien inklusive Versionen löschen; absolvierte Workouts bleiben in der Historie erhalten
 - Planbearbeitung speichert neue Versionen; frühere Versionen lassen sich direkt im Bearbeitungsmenü als neue, höchste Version wiederherstellen
 - Bei der Workout-Auswahl stehen alle gespeicherten Trainingsprofile (auch inaktive) und sämtliche Trainingstage zur Auswahl; zusätzlich ist freies Training möglich
-- Übungsbibliothek mit Suche, Filtern und eigenen Übungen (der Datenbank-Ausbau auf rund 200 Übungen ist noch offen)
+- Übungsbibliothek mit Suche, Filtern und eigenen Übungen
 - Workout-Historie, Monats- und Wochenkalender, Trainingsvolumen, Gewichts- und Wiederholungsverlauf sowie Körperdaten
 - JSON-Backup exportieren/importieren
 - PWA-Manifest und Offline-App-Shell
 
-## Noch nicht enthalten
-- Supabase-Login und echte Cloud-Synchronisierung (benötigt ein Supabase-Projekt und dessen öffentliche Projekt-URL/Anon-Key)
-- Konfliktfreie Synchronisierung mehrerer Geräte
-- Cloud-zu-Lokal-Notfallwiederherstellung
-- Vollständige englische UI-Übersetzung (die Sprachwahl ist vorbereitet; einzelne UI-Texte sind noch deutsch)
-- Übungsbilder (Übungsinfos, Equipment, Muskelgruppe und Ausführung sind vorhanden; Bilder fehlen noch)
+## Version 0.3.2
+Google-Login über Supabase. Anleitung in [CLOUD.md](CLOUD.md).
 
-## Cloud später ergänzen
-Die Cloud wird bewusst nicht vorgetäuscht. Für Supabase werden später benötigt:
-1. Supabase-Projekt
-2. Tabellen und Row Level Security pro Benutzer
-3. Authentifizierung
-4. Sync-Queue und Konfliktstrategie (lokale Daten bleiben bis zur bestätigten Synchronisierung erhalten)
+## Version 0.3.1
+Projektadresse und öffentlicher Schlüssel für IronLog sind eingetragen. Die Datenbank ist eingerichtet. Siehe CLOUD.md für die Anmeldung.
 
-**Wichtig:** Niemals den `service_role`-Key in den Frontend-Code eintragen. Nur den öffentlichen anon/publishable key verwenden und RLS korrekt konfigurieren.
+## Version 0.3.0
+Optionale Supabase-Sicherung mit E-Mail-Code. Einrichtung und Tests stehen in [CLOUD.md](CLOUD.md).
+Lokale Daten bleiben im bisherigen Format. Bei unterschiedlichen Ständen wählst du die Richtung selbst.
+Import und Zurücksetzen trennen die Cloud auf diesem Gerät. Sie löschen keine Cloud-Daten.
 
 ## Bisherige Änderungen
 - Übungsdatenbank deutlich erweitert: Hammer Strength Plate-Loaded/MTS/Select sowie Maschinen, Kabel, Freihantel und Bodyweight.
@@ -45,9 +40,8 @@ Die Cloud wird bewusst nicht vorgetäuscht. Für Supabase werden später benöti
 - Datenmigration ergänzt: bestehende lokale Übungen, Pläne und Historie bleiben erhalten; neue Starter-Übungen werden ergänzt.
 
 ## Noch offen / externe Voraussetzung
-- Cloud-Login, Sync und Cloud-Notfallwiederherstellung sind noch nicht aktiv. Dafür brauche ich deine Supabase-Projekt-URL und den öffentlichen anon/publishable Key; der Service-Role-Key gehört niemals in die App.
 - Die UI ist noch nicht vollständig übersetzt und Übungsbilder fehlen.
-- Mehrgeräte-Konfliktauflösung und echte iPhone-/Android-Gerätetests stehen noch aus.
+- Automatische Zusammenführung mehrerer Geräte und echte iPhone-/Android-Gerätetests stehen noch aus.
 
 
 ## Version 0.2.3 – Sprache und Übungsbibliothek
