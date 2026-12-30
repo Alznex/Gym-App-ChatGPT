@@ -68,7 +68,7 @@
           <button class="filter-chip" data-filter="Freihantel">Freihantel</button>
           <button class="filter-chip" data-filter="Körpergewicht">Körpergewicht</button>
           <button class="filter-chip" data-filter="Kabelzug">Kabelzug</button>
-          <button class="filter-chip" data-filter="Unilateral">Unilateral</button>
+          <button class="filter-chip" data-filter="Band">Band</button><button class="filter-chip" data-filter="Unilateral">Unilateral</button>
         </div>
         <div class="toolbar"><span class="muted small" id="exercise-count"></span><button class="btn btn-outline btn-small" id="add-exercise">＋ Eigene Übung</button></div>
         <div id="exercise-list" class="exercise-grid"></div>
@@ -95,15 +95,15 @@
           <article class="stat-card"><span class="stat-icon">◷</span><strong id="stat-duration">0 h</strong><small>Trainingszeit</small></article>
           <article class="stat-card"><span class="stat-icon">✦</span><strong id="stat-records">0</strong><small>Bestleistungen</small></article>
         </div>
-        <div class="panel chart-panel"><div class="section-head compact"><div><p class="eyebrow">BELASTUNG</p><h2>Trainingsvolumen</h2></div></div><canvas id="volume-chart" height="210" aria-label="Trainingsvolumen im Zeitverlauf"></canvas><p class="chart-note">Summe aus Gewicht × Wiederholungen je Satz.</p></div>
-        <div class="panel chart-panel"><div class="section-head compact"><div><p class="eyebrow">KRAFT</p><h2>Übungsentwicklung</h2></div></div><select id="exercise-stat-select" class="field"></select><canvas id="strength-chart" height="210" aria-label="Gewichtsentwicklung einer Übung"></canvas><p class="chart-note">Bestes Arbeitsgewicht je Training</p><canvas id="reps-chart" height="170" aria-label="Wiederholungsentwicklung einer Übung"></canvas><p class="chart-note">Wiederholungen beim schwersten Satz</p></div>
+        <div class="panel chart-panel"><div class="section-head compact"><div><p class="eyebrow">BELASTUNG</p><h2>Trainingsvolumen</h2></div></div><canvas id="volume-chart" height="210" aria-label="Trainingsvolumen im Zeitverlauf"></canvas><p class="chart-note">Nur abgehakte Sätze · Gewicht × Wiederholungen.</p></div>
+        <div class="panel chart-panel"><div class="section-head compact"><div><p class="eyebrow">KRAFT</p><h2>Übungsentwicklung</h2></div></div><select id="exercise-stat-select" class="field"></select><canvas id="strength-chart" height="210" aria-label="Gewichtsentwicklung einer Übung"></canvas><p class="chart-note">Bestes Arbeitsgewicht je Training</p><canvas id="reps-chart" height="170" aria-label="Wiederholungsentwicklung einer Übung"></canvas><p class="chart-note">Wiederholungen beim schwersten Satz · ohne Gewicht die meisten Wiederholungen</p></div>
         <div class="panel"><div class="section-head compact"><div><p class="eyebrow">MUSKELGRUPPEN</p><h2>Trainingsverteilung</h2></div></div><div id="muscle-stats" class="muscle-bars"></div></div>
         <div class="panel"><div class="section-head compact"><div><p class="eyebrow">KÖRPER</p><h2>Körperdaten</h2></div><button class="text-btn" id="add-body-entry">＋ Eintragen</button></div><div id="body-stats" class="body-stats"></div></div>
       </section>
 
       <section class="view" id="view-history">
         <div class="page-heading"><div><p class="eyebrow">DEIN TRAININGSTAGEBUCH</p><h1>Historie</h1><p class="muted">Jedes Training bleibt nachvollziehbar.</p></div></div>
-        <div id="history-list" class="stack-list"></div>
+        <label class="field-label" for="history-plan-filter">Trainingsprofil</label><select class="field" id="history-plan-filter"></select><div id="history-list" class="stack-list"></div>
       </section>
 
       <section class="view" id="view-workout">
@@ -147,14 +147,16 @@
           <h2>Datensicherung</h2><p class="muted small">Deine Trainingsdaten liegen zunächst lokal auf diesem Gerät. Exportiere regelmäßig eine Sicherung.</p>
           <button class="btn btn-outline btn-block" id="export-data">↓ Lokales Backup exportieren</button>
           <label class="btn btn-outline btn-block file-label">↑ Backup importieren<input type="file" id="import-data" accept="application/json"></label>
+          <details class="changes"><summary>Lokale Sicherungen</summary><p>Vor dem Update, Import oder Ersetzen gesicherte Stände kannst du hier exportieren.</p><div id="backup-list"></div></details>
           <button class="btn btn-danger-outline btn-block" id="reset-data">Lokale Daten zurücksetzen</button>
         </div>
         <div class="panel settings-group">
           <div id="cloud" data-no-translate></div>
         </div>
         <div class="panel settings-group">
-          <h2>Über IronLog</h2><p class="muted small">Version 0.3.3 · Offline-first Workout Tracker</p><details class="changes">
+          <h2>Über IronLog</h2><p class="muted small">Version 0.4.0 · Offline-first Workout Tracker</p><details class="changes">
             <summary>Versionsverlauf</summary>
+            <strong>0.4.0</strong><p>Getrennte Profile, automatische Sicherungen, korrigierte Trainingswerte, Split-Filter und ein genauerer Pausentimer.</p>
             <strong>0.3.3</strong><p>Google-Profil mit Foto oder Initialen. Über das IronLog-Logo geht es zur Startseite.</p>
             <strong>0.3.2</strong><p>Google-Anmeldung für die Cloud-Sicherung.</p>
             <strong>0.3.1</strong><p>IronLog-Projekt verbunden und Zugriffsrechte für private Sicherungen eingerichtet.</p>
@@ -174,11 +176,23 @@
       <button class="nav-item" data-nav="progress"><span>↗</span><small>Progress</small></button>
     </nav>
   </div>
+  <div id="reload-required" hidden><div class="panel"><h2>IronLog</h2><p id="failure-message">Ein anderer Tab hat Daten geändert. Bitte neu laden, um Überschreiben zu vermeiden.</p><button class="btn btn-primary" id="reload-now">Neu laden</button></div></div>
   <div id="modal-root"></div>
   <div id="toast-root" aria-live="polite"></div>
   <script src="./i18n.js"></script>
   <script src="./cloud-config.js"></script>
   <script src="./cloud.js"></script>
+  <script src="./catalog.js"></script>
+  <script src="./model.js"></script>
+  <script src="./core.js"></script>
+  <script src="./storage.js"></script>
+  <script src="./profile.js"></script>
+  <script src="./plans.js"></script>
+  <script src="./exercises.js"></script>
+  <script src="./timer.js"></script>
+  <script src="./workout.js"></script>
+  <script src="./calendar.js"></script>
+  <script src="./statistics.js"></script>
   <script src="./app.js"></script>
 </body>
 </html>

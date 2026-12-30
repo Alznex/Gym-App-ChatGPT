@@ -1,203 +1,1203 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <exerciseNames>
-  <exercise id="ex-1"><de>Bankdrücken</de><en>Bench Press</en></exercise>
-  <exercise id="ex-2"><de>Schrägbankdrücken Kurzhantel</de><en>Incline Dumbbell Press</en></exercise>
-  <exercise id="ex-3"><de>Brustpresse</de><en>Chest Press</en></exercise>
-  <exercise id="ex-4"><de>Butterfly</de><en>Pec Deck Fly</en></exercise>
-  <exercise id="ex-5"><de>Kabel-Flys</de><en>Cable Fly</en></exercise>
-  <exercise id="ex-6"><de>Liegestütze</de><en>Push-up</en></exercise>
-  <exercise id="ex-7"><de>Klimmzüge</de><en>Pull-up</en></exercise>
-  <exercise id="ex-8"><de>Latzug breit</de><en>Wide-Grip Lat Pulldown</en></exercise>
-  <exercise id="ex-9"><de>Rudern sitzend</de><en>Seated Cable Row</en></exercise>
-  <exercise id="ex-10"><de>Langhantelrudern</de><en>Barbell Row</en></exercise>
-  <exercise id="ex-11"><de>Einarmiges Kurzhantelrudern</de><en>Single-Arm Dumbbell Row</en></exercise>
-  <exercise id="ex-12"><de>Face Pulls</de><en>Face Pull</en></exercise>
-  <exercise id="ex-13"><de>Schulterdrücken Maschine</de><en>Machine Shoulder Press</en></exercise>
-  <exercise id="ex-14"><de>Schulterdrücken Kurzhantel</de><en>Dumbbell Shoulder Press</en></exercise>
-  <exercise id="ex-15"><de>Seitheben</de><en>Lateral Raise</en></exercise>
-  <exercise id="ex-16"><de>Reverse Butterfly</de><en>Reverse Pec Deck</en></exercise>
-  <exercise id="ex-17"><de>Bizepscurls</de><en>Biceps Curl</en></exercise>
-  <exercise id="ex-18"><de>Hammercurls</de><en>Hammer Curl</en></exercise>
-  <exercise id="ex-19"><de>Trizepsdrücken Kabel</de><en>Cable Triceps Pushdown</en></exercise>
-  <exercise id="ex-20"><de>Trizeps Overhead Kabel</de><en>Overhead Cable Triceps Extension</en></exercise>
-  <exercise id="ex-21"><de>Kniebeugen</de><en>Barbell Squat</en></exercise>
-  <exercise id="ex-22"><de>Beinpresse</de><en>Leg Press</en></exercise>
-  <exercise id="ex-23"><de>Beinstrecker</de><en>Leg Extension</en></exercise>
-  <exercise id="ex-24"><de>Beinbeuger sitzend</de><en>Seated Leg Curl</en></exercise>
-  <exercise id="ex-25"><de>Rumänisches Kreuzheben</de><en>Romanian Deadlift</en></exercise>
-  <exercise id="ex-26"><de>Bulgarian Split Squat</de><en>Bulgarian Split Squat</en></exercise>
-  <exercise id="ex-27"><de>Wadenheben stehend</de><en>Standing Calf Raise</en></exercise>
-  <exercise id="ex-28"><de>Hip Thrust</de><en>Hip Thrust</en></exercise>
-  <exercise id="ex-29"><de>Plank</de><en>Plank</en></exercise>
-  <exercise id="ex-30"><de>Crunches Kabel</de><en>Cable Crunch</en></exercise>
-  <exercise id="ex-31"><de>Hanging Leg Raises</de><en>Hanging Leg Raise</en></exercise>
-  <exercise id="ex-32"><de>Einarmiges Seitheben Kabel</de><en>Single-Arm Cable Lateral Raise</en></exercise>
-  <exercise id="ex-33"><de>Einbeinige Beinpresse</de><en>Single-Leg Press</en></exercise>
-  <exercise id="ex-34"><de>Dips</de><en>Dip</en></exercise>
-  <exercise id="ex-35"><de>Kreuzheben</de><en>Deadlift</en></exercise>
-  <exercise id="ex-36"><de>Frontkniebeugen</de><en>Front Squat</en></exercise>
-  <exercise id="ex-37"><de>Hackenschmidt-Kniebeugen</de><en>Hack Squat</en></exercise>
-  <exercise id="ex-38"><de>Smith-Machine-Kniebeugen</de><en>Smith Machine Squat</en></exercise>
-  <exercise id="ex-39"><de>Beinstrecker einbeinig</de><en>Single-Leg Extension</en></exercise>
-  <exercise id="ex-40"><de>Beinbeuger liegend</de><en>Lying Leg Curl</en></exercise>
-  <exercise id="ex-41"><de>Glute Kickback</de><en>Glute Kickback</en></exercise>
-  <exercise id="ex-42"><de>Abduktorenmaschine</de><en>Hip Abduction</en></exercise>
-  <exercise id="ex-43"><de>Adduktorenmaschine</de><en>Hip Adduction</en></exercise>
-  <exercise id="ex-44"><de>Good Mornings</de><en>Good Morning</en></exercise>
-  <exercise id="ex-45"><de>Rückenstrecker</de><en>Back Extension</en></exercise>
-  <exercise id="ex-46"><de>Assistierte Klimmzüge</de><en>Assisted Pull-up</en></exercise>
-  <exercise id="ex-47"><de>Brustgestütztes Rudern</de><en>Chest-Supported Row</en></exercise>
-  <exercise id="ex-48"><de>T-Bar Rudern</de><en>T-Bar Row</en></exercise>
-  <exercise id="ex-49"><de>Latzug eng</de><en>Close-Grip Lat Pulldown</en></exercise>
-  <exercise id="ex-50"><de>Pullover Kabel</de><en>Cable Pullover</en></exercise>
-  <exercise id="ex-51"><de>Scottcurls</de><en>Preacher Curl</en></exercise>
-  <exercise id="ex-52"><de>Konzentrationscurls</de><en>Concentration Curl</en></exercise>
-  <exercise id="ex-53"><de>Kabelcurls einarmig</de><en>Single-Arm Cable Curl</en></exercise>
-  <exercise id="ex-54"><de>Skull Crusher</de><en>Lying Triceps Extension</en></exercise>
-  <exercise id="ex-55"><de>Enges Bankdrücken</de><en>Close-Grip Bench Press</en></exercise>
-  <exercise id="ex-56"><de>Trizepsdrücken Kurzhantel über Kopf</de><en>Overhead Dumbbell Triceps Extension</en></exercise>
-  <exercise id="ex-57"><de>Frontheben</de><en>Front Raise</en></exercise>
-  <exercise id="ex-58"><de>Reverse Cable Fly</de><en>Reverse Cable Fly</en></exercise>
-  <exercise id="ex-59"><de>Arnold Press</de><en>Arnold Press</en></exercise>
-  <exercise id="ex-60"><de>Aufrechtes Rudern</de><en>Upright Row</en></exercise>
-  <exercise id="ex-61"><de>Erhöhte Liegestütze</de><en>Incline Push-up</en></exercise>
-  <exercise id="ex-62"><de>Liegestütze mit Zusatzgewicht</de><en>Weighted Push-up</en></exercise>
-  <exercise id="ex-63"><de>Hängendes Knieheben</de><en>Hanging Knee Raise</en></exercise>
-  <exercise id="ex-64"><de>Reverse Crunch</de><en>Reverse Crunch</en></exercise>
-  <exercise id="ex-65"><de>Ab Wheel Rollout</de><en>Ab Wheel Rollout</en></exercise>
-  <exercise id="ex-66"><de>Russian Twists</de><en>Russian Twist</en></exercise>
-  <exercise id="ex-67"><de>Seitstütz</de><en>Side Plank</en></exercise>
-  <exercise id="ex-68"><de>Farmer Walk</de><en>Farmer Carry</en></exercise>
-  <exercise id="ex-extra-1"><de>HS Iso-Lateral Brustpresse</de><en>HS Iso-Lateral Chest Press</en></exercise>
-  <exercise id="ex-extra-2"><de>HS Iso-Lateral Schrägbankdrücken</de><en>HS Iso-Lateral Incline Press</en></exercise>
-  <exercise id="ex-extra-3"><de>HS Iso-Lateral Negativdrücken</de><en>HS Iso-Lateral Decline Press</en></exercise>
-  <exercise id="ex-extra-4"><de>HS MTS Brustpresse</de><en>HS MTS Chest Press</en></exercise>
-  <exercise id="ex-extra-5"><de>HS Iso-Lateral High Row</de><en>HS Iso-Lateral High Row</en></exercise>
-  <exercise id="ex-extra-6"><de>HS Iso-Lateral Low Row</de><en>HS Iso-Lateral Low Row</en></exercise>
-  <exercise id="ex-extra-7"><de>HS Iso-Lateral Front Lat Pulldown</de><en>HS Iso-Lateral Front Lat Pulldown</en></exercise>
-  <exercise id="ex-extra-8"><de>HS Iso-Lateral D.Y. Row</de><en>HS Iso-Lateral D.Y. Row</en></exercise>
-  <exercise id="ex-extra-9"><de>HS Iso-Lateral Schulterdrücken</de><en>HS Iso-Lateral Shoulder Press</en></exercise>
-  <exercise id="ex-extra-10"><de>HS MTS Seitheben</de><en>HS MTS Lateral Raise</en></exercise>
-  <exercise id="ex-extra-11"><de>HS V-Squat</de><en>HS V-Squat</en></exercise>
-  <exercise id="ex-extra-12"><de>HS Linear Leg Press</de><en>HS Linear Leg Press</en></exercise>
-  <exercise id="ex-extra-13"><de>HS Hack Squat</de><en>HS Hack Squat</en></exercise>
-  <exercise id="ex-extra-14"><de>HS Iso-Lateral Beinstrecker</de><en>HS Iso-Lateral Leg Extension</en></exercise>
-  <exercise id="ex-extra-15"><de>HS Iso-Lateral Beinbeuger sitzend</de><en>HS Iso-Lateral Seated Leg Curl</en></exercise>
-  <exercise id="ex-extra-16"><de>HS Kneeling Leg Curl</de><en>HS Kneeling Leg Curl</en></exercise>
-  <exercise id="ex-extra-17"><de>HS Glute Drive</de><en>HS Glute Drive</en></exercise>
-  <exercise id="ex-extra-18"><de>HS Hip Abductor</de><en>HS Hip Abductor</en></exercise>
-  <exercise id="ex-extra-19"><de>HS Bizepscurls</de><en>HS Biceps Curl</en></exercise>
-  <exercise id="ex-extra-20"><de>HS Trizeps Extension</de><en>HS Triceps Extension</en></exercise>
-  <exercise id="ex-extra-21"><de>HS Seated Dip</de><en>HS Seated Dip</en></exercise>
-  <exercise id="ex-extra-22"><de>HS Standing Calf Raise</de><en>HS Standing Calf Raise</en></exercise>
-  <exercise id="ex-extra-23"><de>HS Select Bauchmaschine</de><en>HS Select Abdominal</en></exercise>
-  <exercise id="ex-extra-24"><de>HS Select Rückenstrecker</de><en>HS Select Back Extension</en></exercise>
-  <exercise id="ex-extra-25"><de>HS Iso-Lateral Incline Row</de><en>HS Iso-Lateral Incline Row</en></exercise>
-  <exercise id="ex-extra-26"><de>Brustpresse konvergierend</de><en>Converging Chest Press</en></exercise>
-  <exercise id="ex-extra-27"><de>Schrägbank-Brustpresse Maschine</de><en>Incline Chest Press Machine</en></exercise>
-  <exercise id="ex-extra-28"><de>Kabelüberzüge Maschine</de><en>Machine Pullover</en></exercise>
-  <exercise id="ex-extra-29"><de>Ruderzug Maschine eng</de><en>Close-Grip Machine Row</en></exercise>
-  <exercise id="ex-extra-30"><de>Ruderzug Maschine breit</de><en>Wide-Grip Machine Row</en></exercise>
-  <exercise id="ex-extra-31"><de>Latzug neutral</de><en>Neutral-Grip Lat Pulldown</en></exercise>
-  <exercise id="ex-extra-32"><de>Latzug einarmig</de><en>Single-Arm Lat Pulldown</en></exercise>
-  <exercise id="ex-extra-33"><de>Reverse Hyperextension</de><en>Reverse Hyperextension</en></exercise>
-  <exercise id="ex-extra-34"><de>Pendulum Squat</de><en>Pendulum Squat</en></exercise>
-  <exercise id="ex-extra-35"><de>Belt Squat</de><en>Belt Squat</en></exercise>
-  <exercise id="ex-extra-36"><de>Sissy Squat Maschine</de><en>Machine Sissy Squat</en></exercise>
-  <exercise id="ex-extra-37"><de>Wadenheben sitzend</de><en>Seated Calf Raise</en></exercise>
-  <exercise id="ex-extra-38"><de>Wadenheben an der Beinpresse</de><en>Leg Press Calf Raise</en></exercise>
-  <exercise id="ex-extra-39"><de>Brustgestütztes T-Bar Rudern</de><en>Chest-Supported T-Bar Row</en></exercise>
-  <exercise id="ex-extra-40"><de>Schulterdrücken plate-loaded</de><en>Plate-Loaded Shoulder Press</en></exercise>
-  <exercise id="ex-extra-41"><de>Kabel-Flys von unten</de><en>Low-to-High Cable Fly</en></exercise>
-  <exercise id="ex-extra-42"><de>Kabel-Flys von oben</de><en>High-to-Low Cable Fly</en></exercise>
-  <exercise id="ex-extra-43"><de>Einarmiges Kabel-Bankdrücken</de><en>Single-Arm Cable Press</en></exercise>
-  <exercise id="ex-extra-44"><de>Kabelrudern einarmig</de><en>Single-Arm Cable Row</en></exercise>
-  <exercise id="ex-extra-45"><de>Kabelrudern breit</de><en>Wide-Grip Cable Row</en></exercise>
-  <exercise id="ex-extra-46"><de>Kabelrudern mit V-Griff</de><en>V-Grip Cable Row</en></exercise>
-  <exercise id="ex-extra-47"><de>Kniender Latzug</de><en>Kneeling Lat Pulldown</en></exercise>
-  <exercise id="ex-extra-48"><de>Straight-Arm Pulldown</de><en>Straight-Arm Pulldown</en></exercise>
-  <exercise id="ex-extra-49"><de>Kabel-Seitheben hinter dem Körper</de><en>Behind-the-Body Cable Lateral Raise</en></exercise>
-  <exercise id="ex-extra-50"><de>Kabel-Frontheben</de><en>Cable Front Raise</en></exercise>
-  <exercise id="ex-extra-51"><de>Kabel-Außenrotation</de><en>Cable External Rotation</en></exercise>
-  <exercise id="ex-extra-52"><de>Kabel-Innenrotation</de><en>Cable Internal Rotation</en></exercise>
-  <exercise id="ex-extra-53"><de>Bayesian Curls</de><en>Bayesian Cable Curl</en></exercise>
-  <exercise id="ex-extra-54"><de>Kabelcurls mit SZ-Griff</de><en>EZ-Bar Cable Curl</en></exercise>
-  <exercise id="ex-extra-55"><de>Kabelcurls von oben</de><en>High Cable Curl</en></exercise>
-  <exercise id="ex-extra-56"><de>Trizepsdrücken einarmig</de><en>Single-Arm Cable Pushdown</en></exercise>
-  <exercise id="ex-extra-57"><de>Trizepsdrücken mit V-Griff</de><en>V-Bar Pushdown</en></exercise>
-  <exercise id="ex-extra-58"><de>Trizepsdrücken über Kopf einarmig</de><en>Single-Arm Overhead Cable Extension</en></exercise>
-  <exercise id="ex-extra-59"><de>Cable Woodchopper</de><en>Cable Woodchop</en></exercise>
-  <exercise id="ex-extra-60"><de>Pallof Press</de><en>Pallof Press</en></exercise>
-  <exercise id="ex-extra-61"><de>Kabel-Crunch kniend</de><en>Kneeling Cable Crunch</en></exercise>
-  <exercise id="ex-extra-62"><de>Kurzhantel-Bankdrücken</de><en>Dumbbell Bench Press</en></exercise>
-  <exercise id="ex-extra-63"><de>Negativbankdrücken Langhantel</de><en>Decline Barbell Bench Press</en></exercise>
-  <exercise id="ex-extra-64"><de>Negativbankdrücken Kurzhantel</de><en>Decline Dumbbell Press</en></exercise>
-  <exercise id="ex-extra-65"><de>Kurzhantel-Flys</de><en>Dumbbell Fly</en></exercise>
-  <exercise id="ex-extra-66"><de>Pullover Kurzhantel</de><en>Dumbbell Pullover</en></exercise>
-  <exercise id="ex-extra-67"><de>Pendlay Row</de><en>Pendlay Row</en></exercise>
-  <exercise id="ex-extra-68"><de>Yates Row</de><en>Yates Row</en></exercise>
-  <exercise id="ex-extra-69"><de>Meadows Row</de><en>Meadows Row</en></exercise>
-  <exercise id="ex-extra-70"><de>Kurzhantel-Pullover</de><en>Dumbbell Pullover</en></exercise>
-  <exercise id="ex-extra-71"><de>Shrugs Langhantel</de><en>Barbell Shrug</en></exercise>
-  <exercise id="ex-extra-72"><de>Shrugs Kurzhantel</de><en>Dumbbell Shrug</en></exercise>
-  <exercise id="ex-extra-73"><de>Seitheben vorgebeugt</de><en>Bent-Over Lateral Raise</en></exercise>
-  <exercise id="ex-extra-74"><de>Seitheben sitzend</de><en>Seated Lateral Raise</en></exercise>
-  <exercise id="ex-extra-75"><de>Zottman Curls</de><en>Zottman Curl</en></exercise>
-  <exercise id="ex-extra-76"><de>Reverse Curls Langhantel</de><en>Barbell Reverse Curl</en></exercise>
-  <exercise id="ex-extra-77"><de>Wrist Curls</de><en>Wrist Curl</en></exercise>
-  <exercise id="ex-extra-78"><de>Reverse Wrist Curls</de><en>Reverse Wrist Curl</en></exercise>
-  <exercise id="ex-extra-79"><de>JM Press</de><en>JM Press</en></exercise>
-  <exercise id="ex-extra-80"><de>French Press Kurzhantel</de><en>Dumbbell French Press</en></exercise>
-  <exercise id="ex-extra-81"><de>Ausfallschritte Langhantel</de><en>Barbell Lunge</en></exercise>
-  <exercise id="ex-extra-82"><de>Walking Lunges</de><en>Walking Lunge</en></exercise>
-  <exercise id="ex-extra-83"><de>Step-ups Kurzhantel</de><en>Dumbbell Step-Up</en></exercise>
-  <exercise id="ex-extra-84"><de>Sumo-Kreuzheben</de><en>Sumo Deadlift</en></exercise>
-  <exercise id="ex-extra-85"><de>Kreuzheben mit gestreckten Beinen</de><en>Stiff-Leg Deadlift</en></exercise>
-  <exercise id="ex-extra-86"><de>Good Morning sitzend</de><en>Seated Good Morning</en></exercise>
-  <exercise id="ex-extra-87"><de>Goblet Squat</de><en>Goblet Squat</en></exercise>
-  <exercise id="ex-extra-88"><de>Overhead Squat</de><en>Overhead Squat</en></exercise>
-  <exercise id="ex-extra-89"><de>Front-Foot Elevated Split Squat</de><en>Front-Foot Elevated Split Squat</en></exercise>
-  <exercise id="ex-extra-90"><de>Single-Leg Romanian Deadlift</de><en>Single-Leg Romanian Deadlift</en></exercise>
-  <exercise id="ex-extra-91"><de>Glute Bridge Langhantel</de><en>Barbell Glute Bridge</en></exercise>
-  <exercise id="ex-extra-92"><de>Hip Thrust einbeinig</de><en>Single-Leg Hip Thrust</en></exercise>
-  <exercise id="ex-extra-93"><de>Donkey Calf Raise</de><en>Donkey Calf Raise</en></exercise>
-  <exercise id="ex-extra-94"><de>Chin-ups</de><en>Chin-up</en></exercise>
-  <exercise id="ex-extra-95"><de>Klimmzüge neutral</de><en>Neutral-Grip Pull-up</en></exercise>
-  <exercise id="ex-extra-96"><de>Klimmzüge assistiert neutral</de><en>Assisted Neutral-Grip Pull-up</en></exercise>
-  <exercise id="ex-extra-97"><de>Enge Liegestütze</de><en>Close-Grip Push-up</en></exercise>
-  <exercise id="ex-extra-98"><de>Pike Push-up</de><en>Pike Push-up</en></exercise>
-  <exercise id="ex-extra-99"><de>Handstand-Liegestütze</de><en>Handstand Push-up</en></exercise>
-  <exercise id="ex-extra-100"><de>Inverted Rows</de><en>Inverted Row</en></exercise>
-  <exercise id="ex-extra-101"><de>Nordic Hamstring Curl</de><en>Nordic Hamstring Curl</en></exercise>
-  <exercise id="ex-extra-102"><de>Glute Ham Raise</de><en>Glute-Ham Raise</en></exercise>
-  <exercise id="ex-extra-103"><de>Reverse Nordic Curl</de><en>Reverse Nordic Curl</en></exercise>
-  <exercise id="ex-extra-104"><de>Copenhagen Plank</de><en>Copenhagen Plank</en></exercise>
-  <exercise id="ex-extra-105"><de>Dead Bug</de><en>Dead Bug</en></exercise>
-  <exercise id="ex-extra-106"><de>Bird Dog</de><en>Bird Dog</en></exercise>
-  <exercise id="ex-extra-107"><de>Hollow Body Hold</de><en>Hollow Body Hold</en></exercise>
-  <exercise id="ex-extra-108"><de>Mountain Climbers</de><en>Mountain Climber</en></exercise>
-  <exercise id="ex-extra-109"><de>Burpees</de><en>Burpee</en></exercise>
-  <exercise id="ex-extra-110"><de>Box Jumps</de><en>Box Jump</en></exercise>
-  <exercise id="ex-extra-111"><de>Kettlebell Swing</de><en>Kettlebell Swing</en></exercise>
-  <exercise id="ex-extra-112"><de>Kettlebell Goblet Squat</de><en>Kettlebell Goblet Squat</en></exercise>
-  <exercise id="ex-extra-113"><de>Turkish Get-Up</de><en>Turkish Get-Up</en></exercise>
-  <exercise id="ex-extra-114"><de>Suitcase Carry</de><en>Suitcase Carry</en></exercise>
-  <exercise id="ex-extra-115"><de>Sled Push</de><en>Sled Push</en></exercise>
-  <exercise id="ex-extra-116"><de>Sled Pull</de><en>Sled Pull</en></exercise>
-  <exercise id="ex-extra-117"><de>HS Iso-Lateral Chest Press einarmig</de><en>HS Single-Arm Iso-Lateral Chest Press</en></exercise>
-  <exercise id="ex-extra-118"><de>HS Iso-Lateral Row einarmig</de><en>HS Single-Arm Iso-Lateral Row</en></exercise>
-  <exercise id="ex-extra-119"><de>HS Iso-Lateral Shoulder Press einarmig</de><en>HS Single-Arm Iso-Lateral Shoulder Press</en></exercise>
-  <exercise id="ex-extra-120"><de>HS Kneeling Leg Curl einbeinig</de><en>HS Single-Leg Kneeling Curl</en></exercise>
-  <exercise id="ex-extra-121"><de>HS Linear Hack Press</de><en>HS Linear Hack Press</en></exercise>
-  <exercise id="ex-extra-122"><de>HS Select Leg Extension einbeinig</de><en>HS Single-Leg Select Extension</en></exercise>
-  <exercise id="ex-extra-123"><de>Brustpresse einarmig Maschine</de><en>Single-Arm Machine Chest Press</en></exercise>
-  <exercise id="ex-extra-124"><de>Reverse Fly Maschine einarmig</de><en>Single-Arm Reverse Fly Machine</en></exercise>
-  <exercise id="ex-extra-125"><de>Latzug supiniert</de><en>Supinated Lat Pulldown</en></exercise>
-  <exercise id="ex-extra-126"><de>Kabel-Pullover kniend</de><en>Kneeling Cable Pullover</en></exercise>
-  <exercise id="ex-extra-127"><de>Kabel-Seitheben beidarmig</de><en>Dual Cable Lateral Raise</en></exercise>
-  <exercise id="ex-extra-128"><de>Kabel-Face-Pull hoch</de><en>High Cable Face Pull</en></exercise>
-  <exercise id="ex-extra-129"><de>Kabel-Face-Pull mit Außenrotation</de><en>Face Pull with External Rotation</en></exercise>
-  <exercise id="ex-extra-130"><de>Trap-Bar-Kreuzheben</de><en>Trap Bar Deadlift</en></exercise>
-  <exercise id="ex-extra-131"><de>Defizit-Kreuzheben</de><en>Deficit Deadlift</en></exercise>
-  <exercise id="ex-extra-132"><de>Einarmiges Kurzhantel-Bankdrücken</de><en>Single-Arm Dumbbell Bench Press</en></exercise>
+  <exercise id="ex-1">
+    <de>Bankdrücken</de>
+    <en>Bench Press</en>
+    <cue-de>Stange zur Brust absenken, Unterarme senkrecht führen und nach oben drücken.</cue-de>
+    <cue-en>Lower the bar to your chest with forearms vertical, then press up.</cue-en>
+  </exercise>
+  <exercise id="ex-2">
+    <de>Schrägbankdrücken Kurzhantel</de>
+    <en>Incline Dumbbell Press</en>
+    <cue-de>Hanteln neben der Brust absenken und mit stabilen Handgelenken hochdrücken.</cue-de>
+    <cue-en>Lower the weights beside your chest and press with wrists stacked.</cue-en>
+  </exercise>
+  <exercise id="ex-3">
+    <de>Brustpresse</de>
+    <en>Chest Press</en>
+    <cue-de>Griffe auf Brusthöhe ausrichten und in Druckrichtung führen. Schultern tief halten.</cue-de>
+    <cue-en>Align handles with the chest and press along their path without shrugging.</cue-en>
+  </exercise>
+  <exercise id="ex-4">
+    <de>Butterfly</de>
+    <en>Pec Deck Fly</en>
+    <cue-de>Arme leicht gebeugt in einem Bogen vor der Brust zusammenführen.</cue-de>
+    <cue-en>Bring slightly bent arms together in an arc in front of your chest.</cue-en>
+  </exercise>
+  <exercise id="ex-5">
+    <de>Kabel-Flys</de>
+    <en>Cable Fly</en>
+    <cue-de>Arme leicht gebeugt in einem Bogen vor der Brust zusammenführen.</cue-de>
+    <cue-en>Bring slightly bent arms together in an arc in front of your chest.</cue-en>
+  </exercise>
+  <exercise id="ex-6">
+    <de>Liegestütze</de>
+    <en>Push-up</en>
+    <cue-de>Rumpf und Beine in einer Linie halten, Brust absenken und Boden wegdrücken.</cue-de>
+    <cue-en>Keep a straight body line, lower your chest and push the surface away.</cue-en>
+  </exercise>
+  <exercise id="ex-7">
+    <de>Klimmzüge</de>
+    <en>Pull-up</en>
+    <cue-de>Aus dem Hang die Schulterblätter senken, Ellenbogen zu den Rippen ziehen.</cue-de>
+    <cue-en>From a hang, lower your shoulder blades and pull elbows toward your ribs.</cue-en>
+  </exercise>
+  <exercise id="ex-8">
+    <de>Latzug breit</de>
+    <en>Wide-Grip Lat Pulldown</en>
+    <cue-de>Oberkörper ruhig halten, Ellenbogen nach unten führen und den Zug langsam lösen.</cue-de>
+    <cue-en>Keep your torso still, pull elbows down and release slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-9">
+    <de>Rudern sitzend</de>
+    <en>Seated Cable Row</en>
+    <cue-de>Griff zum Rumpf ziehen, Schulterblätter zusammenführen und langsam nach vorn reichen.</cue-de>
+    <cue-en>Row toward your torso, squeeze shoulder blades together, then reach forward.</cue-en>
+  </exercise>
+  <exercise id="ex-10">
+    <de>Langhantelrudern</de>
+    <en>Barbell Row</en>
+    <cue-de>Aus der Hüfte vorbeugen, Rücken still halten und das Gewicht zu den Rippen ziehen.</cue-de>
+    <cue-en>Hinge forward and row to your ribs without moving your torso.</cue-en>
+  </exercise>
+  <exercise id="ex-11">
+    <de>Einarmiges Kurzhantelrudern</de>
+    <en>Single-Arm Dumbbell Row</en>
+    <cue-de>Aus der Hüfte vorbeugen, Rücken still halten und das Gewicht zu den Rippen ziehen.</cue-de>
+    <cue-en>Hinge forward and row to your ribs without moving your torso.</cue-en>
+  </exercise>
+  <exercise id="ex-12">
+    <de>Face Pulls</de>
+    <en>Face Pull</en>
+    <cue-de>Seil zum Gesicht ziehen und die Enden neben den Ohren trennen.</cue-de>
+    <cue-en>Pull the rope toward your face, separating the ends beside your ears.</cue-en>
+  </exercise>
+  <exercise id="ex-13">
+    <de>Schulterdrücken Maschine</de>
+    <en>Machine Shoulder Press</en>
+    <cue-de>Von Schulterhöhe nach oben drücken, Rippen über dem Becken halten.</cue-de>
+    <cue-en>Press overhead from shoulder height with ribs stacked over the pelvis.</cue-en>
+  </exercise>
+  <exercise id="ex-14">
+    <de>Schulterdrücken Kurzhantel</de>
+    <en>Dumbbell Shoulder Press</en>
+    <cue-de>Von Schulterhöhe nach oben drücken, Rippen über dem Becken halten.</cue-de>
+    <cue-en>Press overhead from shoulder height with ribs stacked over the pelvis.</cue-en>
+  </exercise>
+  <exercise id="ex-15">
+    <de>Seitheben</de>
+    <en>Lateral Raise</en>
+    <cue-de>Ellenbogen leicht gebeugt seitlich anheben und langsam absenken.</cue-de>
+    <cue-en>Raise your elbows out to the sides with a slight bend and lower slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-16">
+    <de>Reverse Butterfly</de>
+    <en>Reverse Pec Deck</en>
+    <cue-de>Arme auf Schulterhöhe öffnen, den Oberkörper dabei ruhig halten.</cue-de>
+    <cue-en>Open your arms at shoulder level without swinging your torso.</cue-en>
+  </exercise>
+  <exercise id="ex-17">
+    <de>Bizepscurls</de>
+    <en>Biceps Curl</en>
+    <cue-de>Oberarme fixieren, Ellenbogen beugen und die Last langsam zurückführen.</cue-de>
+    <cue-en>Keep upper arms steady, flex elbows and lower the load slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-18">
+    <de>Hammercurls</de>
+    <en>Hammer Curl</en>
+    <cue-de>Oberarme fixieren, Ellenbogen beugen und die Last langsam zurückführen.</cue-de>
+    <cue-en>Keep upper arms steady, flex elbows and lower the load slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-19">
+    <de>Trizepsdrücken Kabel</de>
+    <en>Cable Triceps Pushdown</en>
+    <cue-de>Ellenbogen am Körper halten und die Griffe nach unten drücken.</cue-de>
+    <cue-en>Keep elbows close and press the handles down.</cue-en>
+  </exercise>
+  <exercise id="ex-20">
+    <de>Trizeps Overhead Kabel</de>
+    <en>Overhead Cable Triceps Extension</en>
+    <cue-de>Ellenbogen kontrolliert beugen und strecken, ohne die Oberarme stark zu bewegen.</cue-de>
+    <cue-en>Bend and straighten elbows while keeping upper arms steady.</cue-en>
+  </exercise>
+  <exercise id="ex-21">
+    <de>Kniebeugen</de>
+    <en>Barbell Squat</en>
+    <cue-de>Knie in Fußrichtung beugen, ganzen Fuß belasten und gleichmäßig aufstehen.</cue-de>
+    <cue-en>Track knees over toes and stand with even pressure through the feet.</cue-en>
+  </exercise>
+  <exercise id="ex-22">
+    <de>Beinpresse</de>
+    <en>Leg Press</en>
+    <cue-de>Becken an der Lehne lassen und die Plattform gleichmäßig wegdrücken.</cue-de>
+    <cue-en>Keep your hips supported as you press the platform away.</cue-en>
+  </exercise>
+  <exercise id="ex-23">
+    <de>Beinstrecker</de>
+    <en>Leg Extension</en>
+    <cue-de>Knie zur Drehachse ausrichten und das Polster mit dem Schienbein anheben.</cue-de>
+    <cue-en>Align knees with the pivot and lift the pad with your shins.</cue-en>
+  </exercise>
+  <exercise id="ex-24">
+    <de>Beinbeuger sitzend</de>
+    <en>Seated Leg Curl</en>
+    <cue-de>Knie an der Drehachse halten und Fersen zum Gesäß ziehen.</cue-de>
+    <cue-en>Keep knees at the pivot and curl heels toward the glutes.</cue-en>
+  </exercise>
+  <exercise id="ex-25">
+    <de>Rumänisches Kreuzheben</de>
+    <en>Romanian Deadlift</en>
+    <cue-de>Hüfte nach hinten führen und durch Hüftstreckung zurückkehren.</cue-de>
+    <cue-en>Hinge at the hips and extend them to return.</cue-en>
+  </exercise>
+  <exercise id="ex-26">
+    <de>Bulgarian Split Squat</de>
+    <en>Bulgarian Split Squat</en>
+    <cue-de>Beide Knie beugen und über den vorderen Fuß wieder hochdrücken.</cue-de>
+    <cue-en>Bend both knees and push back through your front foot.</cue-en>
+  </exercise>
+  <exercise id="ex-27">
+    <de>Wadenheben stehend</de>
+    <en>Standing Calf Raise</en>
+    <cue-de>Fersen langsam sinken lassen und über die Fußballen anheben.</cue-de>
+    <cue-en>Lower heels slowly, then rise onto the balls of your feet.</cue-en>
+  </exercise>
+  <exercise id="ex-28">
+    <de>Hip Thrust</de>
+    <en>Hip Thrust</en>
+    <cue-de>Becken anheben, Gesäß oben anspannen und kontrolliert absenken.</cue-de>
+    <cue-en>Lift hips, contract glutes at the top and lower with control.</cue-en>
+  </exercise>
+  <exercise id="ex-29">
+    <de>Plank</de>
+    <en>Plank</en>
+    <cue-de>Körper unter Spannung halten und ruhig weiteratmen.</cue-de>
+    <cue-en>Maintain tension through the trunk while breathing steadily.</cue-en>
+  </exercise>
+  <exercise id="ex-30">
+    <de>Crunches Kabel</de>
+    <en>Cable Crunch</en>
+    <cue-de>Rippen in Richtung Becken einrollen und langsam aufrichten.</cue-de>
+    <cue-en>Curl ribs toward your pelvis and return slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-31">
+    <de>Hanging Leg Raises</de>
+    <en>Hanging Leg Raise</en>
+    <cue-de>Becken einrollen und Beine ohne Schwung anheben.</cue-de>
+    <cue-en>Curl the pelvis and lift the legs without swinging.</cue-en>
+  </exercise>
+  <exercise id="ex-32">
+    <de>Einarmiges Seitheben Kabel</de>
+    <en>Single-Arm Cable Lateral Raise</en>
+    <cue-de>Ellenbogen leicht gebeugt seitlich anheben und langsam absenken.</cue-de>
+    <cue-en>Raise your elbows out to the sides with a slight bend and lower slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-33">
+    <de>Einbeinige Beinpresse</de>
+    <en>Single-Leg Press</en>
+    <cue-de>Becken an der Lehne lassen und die Plattform gleichmäßig wegdrücken.</cue-de>
+    <cue-en>Keep your hips supported as you press the platform away.</cue-en>
+  </exercise>
+  <exercise id="ex-34">
+    <de>Dips</de>
+    <en>Dip</en>
+    <cue-de>Ellenbogen beugen und gegen den Widerstand nach unten drücken.</cue-de>
+    <cue-en>Bend the elbows, then press down against resistance.</cue-en>
+  </exercise>
+  <exercise id="ex-35">
+    <de>Kreuzheben</de>
+    <en>Deadlift</en>
+    <cue-de>Gewicht körpernah halten und Knie und Hüfte gemeinsam strecken.</cue-de>
+    <cue-en>Keep the load close and extend knees and hips together.</cue-en>
+  </exercise>
+  <exercise id="ex-36">
+    <de>Frontkniebeugen</de>
+    <en>Front Squat</en>
+    <cue-de>Knie in Fußrichtung beugen, ganzen Fuß belasten und gleichmäßig aufstehen.</cue-de>
+    <cue-en>Track knees over toes and stand with even pressure through the feet.</cue-en>
+  </exercise>
+  <exercise id="ex-37">
+    <de>Hackenschmidt-Kniebeugen</de>
+    <en>Hack Squat</en>
+    <cue-de>Knie in Fußrichtung beugen, ganzen Fuß belasten und gleichmäßig aufstehen.</cue-de>
+    <cue-en>Track knees over toes and stand with even pressure through the feet.</cue-en>
+  </exercise>
+  <exercise id="ex-38">
+    <de>Smith-Machine-Kniebeugen</de>
+    <en>Smith Machine Squat</en>
+    <cue-de>Knie in Fußrichtung beugen, ganzen Fuß belasten und gleichmäßig aufstehen.</cue-de>
+    <cue-en>Track knees over toes and stand with even pressure through the feet.</cue-en>
+  </exercise>
+  <exercise id="ex-39">
+    <de>Beinstrecker einbeinig</de>
+    <en>Single-Leg Extension</en>
+    <cue-de>Knie zur Drehachse ausrichten und das Polster mit dem Schienbein anheben.</cue-de>
+    <cue-en>Align knees with the pivot and lift the pad with your shins.</cue-en>
+  </exercise>
+  <exercise id="ex-40">
+    <de>Beinbeuger liegend</de>
+    <en>Lying Leg Curl</en>
+    <cue-de>Knie an der Drehachse halten und Fersen zum Gesäß ziehen.</cue-de>
+    <cue-en>Keep knees at the pivot and curl heels toward the glutes.</cue-en>
+  </exercise>
+  <exercise id="ex-41">
+    <de>Glute Kickback</de>
+    <en>Glute Kickback</en>
+    <cue-de>Aus der Hüfte nach hinten strecken, Becken ruhig halten.</cue-de>
+    <cue-en>Extend at the hips without rotating the pelvis.</cue-en>
+  </exercise>
+  <exercise id="ex-42">
+    <de>Abduktorenmaschine</de>
+    <en>Hip Abduction</en>
+    <cue-de>Knie gegen das Polster nach außen führen und kontrolliert schließen.</cue-de>
+    <cue-en>Press knees outward against pads and slowly bring them back.</cue-en>
+  </exercise>
+  <exercise id="ex-43">
+    <de>Adduktorenmaschine</de>
+    <en>Hip Adduction</en>
+    <cue-de>Knie gegen die Polster nach innen führen und langsam öffnen.</cue-de>
+    <cue-en>Bring knees together against the pads and reopen slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-44">
+    <de>Good Mornings</de>
+    <en>Good Morning</en>
+    <cue-de>Hüfte nach hinten führen und durch Hüftstreckung zurückkehren.</cue-de>
+    <cue-en>Hinge at the hips and extend them to return.</cue-en>
+  </exercise>
+  <exercise id="ex-45">
+    <de>Rückenstrecker</de>
+    <en>Back Extension</en>
+    <cue-de>Oberkörper kontrolliert bis zur neutralen Position aufrichten.</cue-de>
+    <cue-en>Extend your trunk to a neutral position with control.</cue-en>
+  </exercise>
+  <exercise id="ex-46">
+    <de>Assistierte Klimmzüge</de>
+    <en>Assisted Pull-up</en>
+    <cue-de>Aus dem Hang die Schulterblätter senken, Ellenbogen zu den Rippen ziehen.</cue-de>
+    <cue-en>From a hang, lower your shoulder blades and pull elbows toward your ribs.</cue-en>
+  </exercise>
+  <exercise id="ex-47">
+    <de>Brustgestütztes Rudern</de>
+    <en>Chest-Supported Row</en>
+    <cue-de>Griff zum Rumpf ziehen, Schulterblätter zusammenführen und langsam nach vorn reichen.</cue-de>
+    <cue-en>Row toward your torso, squeeze shoulder blades together, then reach forward.</cue-en>
+  </exercise>
+  <exercise id="ex-48">
+    <de>T-Bar Rudern</de>
+    <en>T-Bar Row</en>
+    <cue-de>Griff zum Rumpf ziehen, Schulterblätter zusammenführen und langsam nach vorn reichen.</cue-de>
+    <cue-en>Row toward your torso, squeeze shoulder blades together, then reach forward.</cue-en>
+  </exercise>
+  <exercise id="ex-49">
+    <de>Latzug eng</de>
+    <en>Close-Grip Lat Pulldown</en>
+    <cue-de>Oberkörper ruhig halten, Ellenbogen nach unten führen und den Zug langsam lösen.</cue-de>
+    <cue-en>Keep your torso still, pull elbows down and release slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-50">
+    <de>Pullover Kabel</de>
+    <en>Cable Pullover</en>
+    <cue-de>Arme fast gestreckt in einem Bogen zum Rumpf führen.</cue-de>
+    <cue-en>Sweep nearly straight arms down toward your torso.</cue-en>
+  </exercise>
+  <exercise id="ex-51">
+    <de>Scottcurls</de>
+    <en>Preacher Curl</en>
+    <cue-de>Oberarme fixieren, Ellenbogen beugen und die Last langsam zurückführen.</cue-de>
+    <cue-en>Keep upper arms steady, flex elbows and lower the load slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-52">
+    <de>Konzentrationscurls</de>
+    <en>Concentration Curl</en>
+    <cue-de>Oberarme fixieren, Ellenbogen beugen und die Last langsam zurückführen.</cue-de>
+    <cue-en>Keep upper arms steady, flex elbows and lower the load slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-53">
+    <de>Kabelcurls einarmig</de>
+    <en>Single-Arm Cable Curl</en>
+    <cue-de>Oberarme fixieren, Ellenbogen beugen und die Last langsam zurückführen.</cue-de>
+    <cue-en>Keep upper arms steady, flex elbows and lower the load slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-54">
+    <de>Skull Crusher</de>
+    <en>Lying Triceps Extension</en>
+    <cue-de>Ellenbogen kontrolliert beugen und strecken, ohne die Oberarme stark zu bewegen.</cue-de>
+    <cue-en>Bend and straighten elbows while keeping upper arms steady.</cue-en>
+  </exercise>
+  <exercise id="ex-55">
+    <de>Enges Bankdrücken</de>
+    <en>Close-Grip Bench Press</en>
+    <cue-de>Stange zur Brust absenken, Unterarme senkrecht führen und nach oben drücken.</cue-de>
+    <cue-en>Lower the bar to your chest with forearms vertical, then press up.</cue-en>
+  </exercise>
+  <exercise id="ex-56">
+    <de>Trizepsdrücken Kurzhantel über Kopf</de>
+    <en>Overhead Dumbbell Triceps Extension</en>
+    <cue-de>Ellenbogen kontrolliert beugen und strecken, ohne die Oberarme stark zu bewegen.</cue-de>
+    <cue-en>Bend and straighten elbows while keeping upper arms steady.</cue-en>
+  </exercise>
+  <exercise id="ex-57">
+    <de>Frontheben</de>
+    <en>Front Raise</en>
+    <cue-de>Arme vor dem Körper bis auf Schulterhöhe anheben.</cue-de>
+    <cue-en>Raise your arms forward to shoulder height.</cue-en>
+  </exercise>
+  <exercise id="ex-58">
+    <de>Reverse Cable Fly</de>
+    <en>Reverse Cable Fly</en>
+    <cue-de>Arme auf Schulterhöhe öffnen, den Oberkörper dabei ruhig halten.</cue-de>
+    <cue-en>Open your arms at shoulder level without swinging your torso.</cue-en>
+  </exercise>
+  <exercise id="ex-59">
+    <de>Arnold Press</de>
+    <en>Arnold Press</en>
+    <cue-de>Von Schulterhöhe nach oben drücken, Rippen über dem Becken halten.</cue-de>
+    <cue-en>Press overhead from shoulder height with ribs stacked over the pelvis.</cue-en>
+  </exercise>
+  <exercise id="ex-60">
+    <de>Aufrechtes Rudern</de>
+    <en>Upright Row</en>
+    <cue-de>Gewicht körpernah mit den Ellenbogen anführen.</cue-de>
+    <cue-en>Lead with the elbows while keeping the weight close.</cue-en>
+  </exercise>
+  <exercise id="ex-61">
+    <de>Erhöhte Liegestütze</de>
+    <en>Incline Push-up</en>
+    <cue-de>Rumpf und Beine in einer Linie halten, Brust absenken und Boden wegdrücken.</cue-de>
+    <cue-en>Keep a straight body line, lower your chest and push the surface away.</cue-en>
+  </exercise>
+  <exercise id="ex-62">
+    <de>Liegestütze mit Zusatzgewicht</de>
+    <en>Weighted Push-up</en>
+    <cue-de>Rumpf und Beine in einer Linie halten, Brust absenken und Boden wegdrücken.</cue-de>
+    <cue-en>Keep a straight body line, lower your chest and push the surface away.</cue-en>
+  </exercise>
+  <exercise id="ex-63">
+    <de>Hängendes Knieheben</de>
+    <en>Hanging Knee Raise</en>
+    <cue-de>Becken einrollen und Beine ohne Schwung anheben.</cue-de>
+    <cue-en>Curl the pelvis and lift the legs without swinging.</cue-en>
+  </exercise>
+  <exercise id="ex-64">
+    <de>Reverse Crunch</de>
+    <en>Reverse Crunch</en>
+    <cue-de>Becken einrollen und Beine ohne Schwung anheben.</cue-de>
+    <cue-en>Curl the pelvis and lift the legs without swinging.</cue-en>
+  </exercise>
+  <exercise id="ex-65">
+    <de>Ab Wheel Rollout</de>
+    <en>Ab Wheel Rollout</en>
+    <cue-de>Rad langsam vorrollen und den Rumpf gegen Durchhängen stabilisieren.</cue-de>
+    <cue-en>Roll forward slowly, keeping your trunk from sagging.</cue-en>
+  </exercise>
+  <exercise id="ex-66">
+    <de>Russian Twists</de>
+    <en>Russian Twist</en>
+    <cue-de>Rumpf kontrolliert drehen, ohne die Arme vorauseilen zu lassen.</cue-de>
+    <cue-en>Rotate the torso with control and keep hands aligned with the chest.</cue-en>
+  </exercise>
+  <exercise id="ex-67">
+    <de>Seitstütz</de>
+    <en>Side Plank</en>
+    <cue-de>Körper unter Spannung halten und ruhig weiteratmen.</cue-de>
+    <cue-en>Maintain tension through the trunk while breathing steadily.</cue-en>
+  </exercise>
+  <exercise id="ex-68">
+    <de>Farmer Walk</de>
+    <en>Farmer Carry</en>
+    <cue-de>Aufrecht mit gleichmäßigen Schritten gehen, Oberkörper mittig halten.</cue-de>
+    <cue-en>Walk tall with even steps, keeping your torso centered.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-1">
+    <de>HS Iso-Lateral Brustpresse</de>
+    <en>HS Iso-Lateral Chest Press</en>
+    <cue-de>Griffe auf Brusthöhe ausrichten und in Druckrichtung führen. Schultern tief halten.</cue-de>
+    <cue-en>Align handles with the chest and press along their path without shrugging.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-2">
+    <de>HS Iso-Lateral Schrägbankdrücken</de>
+    <en>HS Iso-Lateral Incline Press</en>
+    <cue-de>Griffe auf Brusthöhe ausrichten und in Druckrichtung führen. Schultern tief halten.</cue-de>
+    <cue-en>Align handles with the chest and press along their path without shrugging.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-3">
+    <de>HS Iso-Lateral Negativdrücken</de>
+    <en>HS Iso-Lateral Decline Press</en>
+    <cue-de>Griffe auf Brusthöhe ausrichten und in Druckrichtung führen. Schultern tief halten.</cue-de>
+    <cue-en>Align handles with the chest and press along their path without shrugging.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-4">
+    <de>HS MTS Brustpresse</de>
+    <en>HS MTS Chest Press</en>
+    <cue-de>Griffe auf Brusthöhe ausrichten und in Druckrichtung führen. Schultern tief halten.</cue-de>
+    <cue-en>Align handles with the chest and press along their path without shrugging.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-5">
+    <de>HS Iso-Lateral High Row</de>
+    <en>HS Iso-Lateral High Row</en>
+    <cue-de>Griff zum Rumpf ziehen, Schulterblätter zusammenführen und langsam nach vorn reichen.</cue-de>
+    <cue-en>Row toward your torso, squeeze shoulder blades together, then reach forward.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-6">
+    <de>HS Iso-Lateral Low Row</de>
+    <en>HS Iso-Lateral Low Row</en>
+    <cue-de>Griff zum Rumpf ziehen, Schulterblätter zusammenführen und langsam nach vorn reichen.</cue-de>
+    <cue-en>Row toward your torso, squeeze shoulder blades together, then reach forward.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-7">
+    <de>HS Iso-Lateral Front Lat Pulldown</de>
+    <en>HS Iso-Lateral Front Lat Pulldown</en>
+    <cue-de>Oberkörper ruhig halten, Ellenbogen nach unten führen und den Zug langsam lösen.</cue-de>
+    <cue-en>Keep your torso still, pull elbows down and release slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-8">
+    <de>HS Iso-Lateral D.Y. Row</de>
+    <en>HS Iso-Lateral D.Y. Row</en>
+    <cue-de>Griff zum Rumpf ziehen, Schulterblätter zusammenführen und langsam nach vorn reichen.</cue-de>
+    <cue-en>Row toward your torso, squeeze shoulder blades together, then reach forward.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-9">
+    <de>HS Iso-Lateral Schulterdrücken</de>
+    <en>HS Iso-Lateral Shoulder Press</en>
+    <cue-de>Von Schulterhöhe nach oben drücken, Rippen über dem Becken halten.</cue-de>
+    <cue-en>Press overhead from shoulder height with ribs stacked over the pelvis.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-10">
+    <de>HS MTS Seitheben</de>
+    <en>HS MTS Lateral Raise</en>
+    <cue-de>Ellenbogen leicht gebeugt seitlich anheben und langsam absenken.</cue-de>
+    <cue-en>Raise your elbows out to the sides with a slight bend and lower slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-11">
+    <de>HS V-Squat</de>
+    <en>HS V-Squat</en>
+    <cue-de>Knie in Fußrichtung beugen, ganzen Fuß belasten und gleichmäßig aufstehen.</cue-de>
+    <cue-en>Track knees over toes and stand with even pressure through the feet.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-12">
+    <de>HS Linear Leg Press</de>
+    <en>HS Linear Leg Press</en>
+    <cue-de>Becken an der Lehne lassen und die Plattform gleichmäßig wegdrücken.</cue-de>
+    <cue-en>Keep your hips supported as you press the platform away.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-13">
+    <de>HS Hack Squat</de>
+    <en>HS Hack Squat</en>
+    <cue-de>Knie in Fußrichtung beugen, ganzen Fuß belasten und gleichmäßig aufstehen.</cue-de>
+    <cue-en>Track knees over toes and stand with even pressure through the feet.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-14">
+    <de>HS Iso-Lateral Beinstrecker</de>
+    <en>HS Iso-Lateral Leg Extension</en>
+    <cue-de>Knie zur Drehachse ausrichten und das Polster mit dem Schienbein anheben.</cue-de>
+    <cue-en>Align knees with the pivot and lift the pad with your shins.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-15">
+    <de>HS Iso-Lateral Beinbeuger sitzend</de>
+    <en>HS Iso-Lateral Seated Leg Curl</en>
+    <cue-de>Knie an der Drehachse halten und Fersen zum Gesäß ziehen.</cue-de>
+    <cue-en>Keep knees at the pivot and curl heels toward the glutes.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-16">
+    <de>HS Kneeling Leg Curl</de>
+    <en>HS Kneeling Leg Curl</en>
+    <cue-de>Knie an der Drehachse halten und Fersen zum Gesäß ziehen.</cue-de>
+    <cue-en>Keep knees at the pivot and curl heels toward the glutes.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-17">
+    <de>HS Glute Drive</de>
+    <en>HS Glute Drive</en>
+    <cue-de>Becken anheben, Gesäß oben anspannen und kontrolliert absenken.</cue-de>
+    <cue-en>Lift hips, contract glutes at the top and lower with control.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-18">
+    <de>HS Hip Abductor</de>
+    <en>HS Hip Abductor</en>
+    <cue-de>Knie gegen das Polster nach außen führen und kontrolliert schließen.</cue-de>
+    <cue-en>Press knees outward against pads and slowly bring them back.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-19">
+    <de>HS Bizepscurls</de>
+    <en>HS Biceps Curl</en>
+    <cue-de>Oberarme fixieren, Ellenbogen beugen und die Last langsam zurückführen.</cue-de>
+    <cue-en>Keep upper arms steady, flex elbows and lower the load slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-20">
+    <de>HS Trizeps Extension</de>
+    <en>HS Triceps Extension</en>
+    <cue-de>Ellenbogen am Körper halten und die Griffe nach unten drücken.</cue-de>
+    <cue-en>Keep elbows close and press the handles down.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-21">
+    <de>HS Seated Dip</de>
+    <en>HS Seated Dip</en>
+    <cue-de>Ellenbogen beugen und gegen den Widerstand nach unten drücken.</cue-de>
+    <cue-en>Bend the elbows, then press down against resistance.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-22">
+    <de>HS Standing Calf Raise</de>
+    <en>HS Standing Calf Raise</en>
+    <cue-de>Fersen langsam sinken lassen und über die Fußballen anheben.</cue-de>
+    <cue-en>Lower heels slowly, then rise onto the balls of your feet.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-23">
+    <de>HS Select Bauchmaschine</de>
+    <en>HS Select Abdominal</en>
+    <cue-de>Rippen in Richtung Becken einrollen und langsam aufrichten.</cue-de>
+    <cue-en>Curl ribs toward your pelvis and return slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-24">
+    <de>HS Select Rückenstrecker</de>
+    <en>HS Select Back Extension</en>
+    <cue-de>Oberkörper kontrolliert bis zur neutralen Position aufrichten.</cue-de>
+    <cue-en>Extend your trunk to a neutral position with control.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-25">
+    <de>HS Iso-Lateral Incline Row</de>
+    <en>HS Iso-Lateral Incline Row</en>
+    <cue-de>Griff zum Rumpf ziehen, Schulterblätter zusammenführen und langsam nach vorn reichen.</cue-de>
+    <cue-en>Row toward your torso, squeeze shoulder blades together, then reach forward.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-26">
+    <de>Brustpresse konvergierend</de>
+    <en>Converging Chest Press</en>
+    <cue-de>Griffe auf Brusthöhe ausrichten und in Druckrichtung führen. Schultern tief halten.</cue-de>
+    <cue-en>Align handles with the chest and press along their path without shrugging.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-27">
+    <de>Schrägbank-Brustpresse Maschine</de>
+    <en>Incline Chest Press Machine</en>
+    <cue-de>Griffe auf Brusthöhe ausrichten und in Druckrichtung führen. Schultern tief halten.</cue-de>
+    <cue-en>Align handles with the chest and press along their path without shrugging.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-28">
+    <de>Kabelüberzüge Maschine</de>
+    <en>Machine Pullover</en>
+    <cue-de>Arme fast gestreckt in einem Bogen zum Rumpf führen.</cue-de>
+    <cue-en>Sweep nearly straight arms down toward your torso.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-29">
+    <de>Ruderzug Maschine eng</de>
+    <en>Close-Grip Machine Row</en>
+    <cue-de>Griff zum Rumpf ziehen, Schulterblätter zusammenführen und langsam nach vorn reichen.</cue-de>
+    <cue-en>Row toward your torso, squeeze shoulder blades together, then reach forward.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-30">
+    <de>Ruderzug Maschine breit</de>
+    <en>Wide-Grip Machine Row</en>
+    <cue-de>Griff zum Rumpf ziehen, Schulterblätter zusammenführen und langsam nach vorn reichen.</cue-de>
+    <cue-en>Row toward your torso, squeeze shoulder blades together, then reach forward.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-31">
+    <de>Latzug neutral</de>
+    <en>Neutral-Grip Lat Pulldown</en>
+    <cue-de>Oberkörper ruhig halten, Ellenbogen nach unten führen und den Zug langsam lösen.</cue-de>
+    <cue-en>Keep your torso still, pull elbows down and release slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-32">
+    <de>Latzug einarmig</de>
+    <en>Single-Arm Lat Pulldown</en>
+    <cue-de>Oberkörper ruhig halten, Ellenbogen nach unten führen und den Zug langsam lösen.</cue-de>
+    <cue-en>Keep your torso still, pull elbows down and release slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-33">
+    <de>Reverse Hyperextension</de>
+    <en>Reverse Hyperextension</en>
+    <cue-de>Aus der Hüfte nach hinten strecken, Becken ruhig halten.</cue-de>
+    <cue-en>Extend at the hips without rotating the pelvis.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-34">
+    <de>Pendulum Squat</de>
+    <en>Pendulum Squat</en>
+    <cue-de>Knie in Fußrichtung beugen, ganzen Fuß belasten und gleichmäßig aufstehen.</cue-de>
+    <cue-en>Track knees over toes and stand with even pressure through the feet.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-35">
+    <de>Belt Squat</de>
+    <en>Belt Squat</en>
+    <cue-de>Knie in Fußrichtung beugen, ganzen Fuß belasten und gleichmäßig aufstehen.</cue-de>
+    <cue-en>Track knees over toes and stand with even pressure through the feet.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-36">
+    <de>Sissy Squat Maschine</de>
+    <en>Machine Sissy Squat</en>
+    <cue-de>Hüfte gestreckt halten und die Knie kontrolliert beugen.</cue-de>
+    <cue-en>Keep hips extended and bend knees with control.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-37">
+    <de>Wadenheben sitzend</de>
+    <en>Seated Calf Raise</en>
+    <cue-de>Fersen langsam sinken lassen und über die Fußballen anheben.</cue-de>
+    <cue-en>Lower heels slowly, then rise onto the balls of your feet.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-38">
+    <de>Wadenheben an der Beinpresse</de>
+    <en>Leg Press Calf Raise</en>
+    <cue-de>Fersen langsam sinken lassen und über die Fußballen anheben.</cue-de>
+    <cue-en>Lower heels slowly, then rise onto the balls of your feet.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-39">
+    <de>Brustgestütztes T-Bar Rudern</de>
+    <en>Chest-Supported T-Bar Row</en>
+    <cue-de>Griff zum Rumpf ziehen, Schulterblätter zusammenführen und langsam nach vorn reichen.</cue-de>
+    <cue-en>Row toward your torso, squeeze shoulder blades together, then reach forward.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-40">
+    <de>Schulterdrücken plate-loaded</de>
+    <en>Plate-Loaded Shoulder Press</en>
+    <cue-de>Von Schulterhöhe nach oben drücken, Rippen über dem Becken halten.</cue-de>
+    <cue-en>Press overhead from shoulder height with ribs stacked over the pelvis.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-41">
+    <de>Kabel-Flys von unten</de>
+    <en>Low-to-High Cable Fly</en>
+    <cue-de>Arme leicht gebeugt in einem Bogen vor der Brust zusammenführen.</cue-de>
+    <cue-en>Bring slightly bent arms together in an arc in front of your chest.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-42">
+    <de>Kabel-Flys von oben</de>
+    <en>High-to-Low Cable Fly</en>
+    <cue-de>Arme leicht gebeugt in einem Bogen vor der Brust zusammenführen.</cue-de>
+    <cue-en>Bring slightly bent arms together in an arc in front of your chest.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-43">
+    <de>Einarmiges Kabel-Bankdrücken</de>
+    <en>Single-Arm Cable Press</en>
+    <cue-de>Griffe auf Brusthöhe ausrichten und in Druckrichtung führen. Schultern tief halten.</cue-de>
+    <cue-en>Align handles with the chest and press along their path without shrugging.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-44">
+    <de>Kabelrudern einarmig</de>
+    <en>Single-Arm Cable Row</en>
+    <cue-de>Griff zum Rumpf ziehen, Schulterblätter zusammenführen und langsam nach vorn reichen.</cue-de>
+    <cue-en>Row toward your torso, squeeze shoulder blades together, then reach forward.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-45">
+    <de>Kabelrudern breit</de>
+    <en>Wide-Grip Cable Row</en>
+    <cue-de>Griff zum Rumpf ziehen, Schulterblätter zusammenführen und langsam nach vorn reichen.</cue-de>
+    <cue-en>Row toward your torso, squeeze shoulder blades together, then reach forward.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-46">
+    <de>Kabelrudern mit V-Griff</de>
+    <en>V-Grip Cable Row</en>
+    <cue-de>Griff zum Rumpf ziehen, Schulterblätter zusammenführen und langsam nach vorn reichen.</cue-de>
+    <cue-en>Row toward your torso, squeeze shoulder blades together, then reach forward.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-47">
+    <de>Kniender Latzug</de>
+    <en>Kneeling Lat Pulldown</en>
+    <cue-de>Oberkörper ruhig halten, Ellenbogen nach unten führen und den Zug langsam lösen.</cue-de>
+    <cue-en>Keep your torso still, pull elbows down and release slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-48">
+    <de>Straight-Arm Pulldown</de>
+    <en>Straight-Arm Pulldown</en>
+    <cue-de>Arme fast gestreckt in einem Bogen zum Rumpf führen.</cue-de>
+    <cue-en>Sweep nearly straight arms down toward your torso.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-49">
+    <de>Kabel-Seitheben hinter dem Körper</de>
+    <en>Behind-the-Body Cable Lateral Raise</en>
+    <cue-de>Ellenbogen leicht gebeugt seitlich anheben und langsam absenken.</cue-de>
+    <cue-en>Raise your elbows out to the sides with a slight bend and lower slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-50">
+    <de>Kabel-Frontheben</de>
+    <en>Cable Front Raise</en>
+    <cue-de>Arme vor dem Körper bis auf Schulterhöhe anheben.</cue-de>
+    <cue-en>Raise your arms forward to shoulder height.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-51">
+    <de>Kabel-Außenrotation</de>
+    <en>Cable External Rotation</en>
+    <cue-de>Ellenbogen seitlich fixieren und Unterarm nach außen drehen.</cue-de>
+    <cue-en>Keep the elbow tucked and rotate your forearm out.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-52">
+    <de>Kabel-Innenrotation</de>
+    <en>Cable Internal Rotation</en>
+    <cue-de>Ellenbogen seitlich fixieren und Unterarm nach innen drehen.</cue-de>
+    <cue-en>Keep the elbow tucked and rotate your forearm inward.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-53">
+    <de>Bayesian Curls</de>
+    <en>Bayesian Cable Curl</en>
+    <cue-de>Oberarme fixieren, Ellenbogen beugen und die Last langsam zurückführen.</cue-de>
+    <cue-en>Keep upper arms steady, flex elbows and lower the load slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-54">
+    <de>Kabelcurls mit SZ-Griff</de>
+    <en>EZ-Bar Cable Curl</en>
+    <cue-de>Oberarme fixieren, Ellenbogen beugen und die Last langsam zurückführen.</cue-de>
+    <cue-en>Keep upper arms steady, flex elbows and lower the load slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-55">
+    <de>Kabelcurls von oben</de>
+    <en>High Cable Curl</en>
+    <cue-de>Oberarme fixieren, Ellenbogen beugen und die Last langsam zurückführen.</cue-de>
+    <cue-en>Keep upper arms steady, flex elbows and lower the load slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-56">
+    <de>Trizepsdrücken einarmig</de>
+    <en>Single-Arm Cable Pushdown</en>
+    <cue-de>Ellenbogen am Körper halten und die Griffe nach unten drücken.</cue-de>
+    <cue-en>Keep elbows close and press the handles down.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-57">
+    <de>Trizepsdrücken mit V-Griff</de>
+    <en>V-Bar Pushdown</en>
+    <cue-de>Ellenbogen am Körper halten und die Griffe nach unten drücken.</cue-de>
+    <cue-en>Keep elbows close and press the handles down.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-58">
+    <de>Trizepsdrücken über Kopf einarmig</de>
+    <en>Single-Arm Overhead Cable Extension</en>
+    <cue-de>Ellenbogen kontrolliert beugen und strecken, ohne die Oberarme stark zu bewegen.</cue-de>
+    <cue-en>Bend and straighten elbows while keeping upper arms steady.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-59">
+    <de>Cable Woodchopper</de>
+    <en>Cable Woodchop</en>
+    <cue-de>Rumpf kontrolliert drehen, ohne die Arme vorauseilen zu lassen.</cue-de>
+    <cue-en>Rotate the torso with control and keep hands aligned with the chest.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-60">
+    <de>Pallof Press</de>
+    <en>Pallof Press</en>
+    <cue-de>Griff gerade vor die Brust drücken und der Drehung widerstehen.</cue-de>
+    <cue-en>Press straight forward and resist rotation.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-61">
+    <de>Kabel-Crunch kniend</de>
+    <en>Kneeling Cable Crunch</en>
+    <cue-de>Rippen in Richtung Becken einrollen und langsam aufrichten.</cue-de>
+    <cue-en>Curl ribs toward your pelvis and return slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-62">
+    <de>Kurzhantel-Bankdrücken</de>
+    <en>Dumbbell Bench Press</en>
+    <cue-de>Hanteln neben der Brust absenken und mit stabilen Handgelenken hochdrücken.</cue-de>
+    <cue-en>Lower the weights beside your chest and press with wrists stacked.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-63">
+    <de>Negativbankdrücken Langhantel</de>
+    <en>Decline Barbell Bench Press</en>
+    <cue-de>Stange zur Brust absenken, Unterarme senkrecht führen und nach oben drücken.</cue-de>
+    <cue-en>Lower the bar to your chest with forearms vertical, then press up.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-64">
+    <de>Negativbankdrücken Kurzhantel</de>
+    <en>Decline Dumbbell Press</en>
+    <cue-de>Hanteln neben der Brust absenken und mit stabilen Handgelenken hochdrücken.</cue-de>
+    <cue-en>Lower the weights beside your chest and press with wrists stacked.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-65">
+    <de>Kurzhantel-Flys</de>
+    <en>Dumbbell Fly</en>
+    <cue-de>Arme leicht gebeugt in einem Bogen vor der Brust zusammenführen.</cue-de>
+    <cue-en>Bring slightly bent arms together in an arc in front of your chest.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-67">
+    <de>Pendlay Row</de>
+    <en>Pendlay Row</en>
+    <cue-de>Aus der Hüfte vorbeugen, Rücken still halten und das Gewicht zu den Rippen ziehen.</cue-de>
+    <cue-en>Hinge forward and row to your ribs without moving your torso.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-68">
+    <de>Yates Row</de>
+    <en>Yates Row</en>
+    <cue-de>Aus der Hüfte vorbeugen, Rücken still halten und das Gewicht zu den Rippen ziehen.</cue-de>
+    <cue-en>Hinge forward and row to your ribs without moving your torso.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-69">
+    <de>Meadows Row</de>
+    <en>Meadows Row</en>
+    <cue-de>Aus der Hüfte vorbeugen, Rücken still halten und das Gewicht zu den Rippen ziehen.</cue-de>
+    <cue-en>Hinge forward and row to your ribs without moving your torso.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-70">
+    <de>Kurzhantel-Pullover</de>
+    <en>Dumbbell Pullover</en>
+    <cue-de>Im Liegen die Hantel mit leicht gebeugten Armen hinter den Kopf führen und zurückziehen.</cue-de>
+    <cue-en>Lie back and arc the weight behind your head and back with elbows slightly bent.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-71">
+    <de>Shrugs Langhantel</de>
+    <en>Barbell Shrug</en>
+    <cue-de>Schultern gerade nach oben ziehen und ohne Kreisen absenken.</cue-de>
+    <cue-en>Shrug straight up and lower without rolling your shoulders.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-72">
+    <de>Shrugs Kurzhantel</de>
+    <en>Dumbbell Shrug</en>
+    <cue-de>Schultern gerade nach oben ziehen und ohne Kreisen absenken.</cue-de>
+    <cue-en>Shrug straight up and lower without rolling your shoulders.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-73">
+    <de>Seitheben vorgebeugt</de>
+    <en>Bent-Over Lateral Raise</en>
+    <cue-de>Arme auf Schulterhöhe öffnen, den Oberkörper dabei ruhig halten.</cue-de>
+    <cue-en>Open your arms at shoulder level without swinging your torso.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-74">
+    <de>Seitheben sitzend</de>
+    <en>Seated Lateral Raise</en>
+    <cue-de>Ellenbogen leicht gebeugt seitlich anheben und langsam absenken.</cue-de>
+    <cue-en>Raise your elbows out to the sides with a slight bend and lower slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-75">
+    <de>Zottman Curls</de>
+    <en>Zottman Curl</en>
+    <cue-de>Oberarme fixieren, Ellenbogen beugen und die Last langsam zurückführen.</cue-de>
+    <cue-en>Keep upper arms steady, flex elbows and lower the load slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-76">
+    <de>Reverse Curls Langhantel</de>
+    <en>Barbell Reverse Curl</en>
+    <cue-de>Oberarme fixieren, Ellenbogen beugen und die Last langsam zurückführen.</cue-de>
+    <cue-en>Keep upper arms steady, flex elbows and lower the load slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-77">
+    <de>Wrist Curls</de>
+    <en>Wrist Curl</en>
+    <cue-de>Unterarme ablegen und das Gewicht nur im Handgelenk bewegen.</cue-de>
+    <cue-en>Support the forearms and move only at the wrists.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-78">
+    <de>Reverse Wrist Curls</de>
+    <en>Reverse Wrist Curl</en>
+    <cue-de>Unterarme ablegen und das Gewicht nur im Handgelenk bewegen.</cue-de>
+    <cue-en>Support the forearms and move only at the wrists.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-79">
+    <de>JM Press</de>
+    <en>JM Press</en>
+    <cue-de>Ellenbogen kontrolliert beugen und strecken, ohne die Oberarme stark zu bewegen.</cue-de>
+    <cue-en>Bend and straighten elbows while keeping upper arms steady.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-80">
+    <de>French Press Kurzhantel</de>
+    <en>Dumbbell French Press</en>
+    <cue-de>Ellenbogen kontrolliert beugen und strecken, ohne die Oberarme stark zu bewegen.</cue-de>
+    <cue-en>Bend and straighten elbows while keeping upper arms steady.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-81">
+    <de>Ausfallschritte Langhantel</de>
+    <en>Barbell Lunge</en>
+    <cue-de>Beide Knie beugen und über den vorderen Fuß wieder hochdrücken.</cue-de>
+    <cue-en>Bend both knees and push back through your front foot.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-82">
+    <de>Walking Lunges</de>
+    <en>Walking Lunge</en>
+    <cue-de>Beide Knie beugen und über den vorderen Fuß wieder hochdrücken.</cue-de>
+    <cue-en>Bend both knees and push back through your front foot.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-83">
+    <de>Step-ups Kurzhantel</de>
+    <en>Dumbbell Step-Up</en>
+    <cue-de>Ganzen Fuß aufsetzen und über das obere Bein aufsteigen.</cue-de>
+    <cue-en>Plant the whole foot on the step and drive through the upper leg.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-84">
+    <de>Sumo-Kreuzheben</de>
+    <en>Sumo Deadlift</en>
+    <cue-de>Gewicht körpernah halten und Knie und Hüfte gemeinsam strecken.</cue-de>
+    <cue-en>Keep the load close and extend knees and hips together.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-85">
+    <de>Kreuzheben mit gestreckten Beinen</de>
+    <en>Stiff-Leg Deadlift</en>
+    <cue-de>Hüfte nach hinten führen und durch Hüftstreckung zurückkehren.</cue-de>
+    <cue-en>Hinge at the hips and extend them to return.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-86">
+    <de>Good Morning sitzend</de>
+    <en>Seated Good Morning</en>
+    <cue-de>Hüfte nach hinten führen und durch Hüftstreckung zurückkehren.</cue-de>
+    <cue-en>Hinge at the hips and extend them to return.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-87">
+    <de>Goblet Squat</de>
+    <en>Goblet Squat</en>
+    <cue-de>Knie in Fußrichtung beugen, ganzen Fuß belasten und gleichmäßig aufstehen.</cue-de>
+    <cue-en>Track knees over toes and stand with even pressure through the feet.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-88">
+    <de>Overhead Squat</de>
+    <en>Overhead Squat</en>
+    <cue-de>Knie in Fußrichtung beugen, ganzen Fuß belasten und gleichmäßig aufstehen.</cue-de>
+    <cue-en>Track knees over toes and stand with even pressure through the feet.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-89">
+    <de>Front-Foot Elevated Split Squat</de>
+    <en>Front-Foot Elevated Split Squat</en>
+    <cue-de>Beide Knie beugen und über den vorderen Fuß wieder hochdrücken.</cue-de>
+    <cue-en>Bend both knees and push back through your front foot.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-90">
+    <de>Single-Leg Romanian Deadlift</de>
+    <en>Single-Leg Romanian Deadlift</en>
+    <cue-de>Hüfte nach hinten führen und durch Hüftstreckung zurückkehren.</cue-de>
+    <cue-en>Hinge at the hips and extend them to return.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-91">
+    <de>Glute Bridge Langhantel</de>
+    <en>Barbell Glute Bridge</en>
+    <cue-de>Becken anheben, Gesäß oben anspannen und kontrolliert absenken.</cue-de>
+    <cue-en>Lift hips, contract glutes at the top and lower with control.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-92">
+    <de>Hip Thrust einbeinig</de>
+    <en>Single-Leg Hip Thrust</en>
+    <cue-de>Becken anheben, Gesäß oben anspannen und kontrolliert absenken.</cue-de>
+    <cue-en>Lift hips, contract glutes at the top and lower with control.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-93">
+    <de>Donkey Calf Raise</de>
+    <en>Donkey Calf Raise</en>
+    <cue-de>Fersen langsam sinken lassen und über die Fußballen anheben.</cue-de>
+    <cue-en>Lower heels slowly, then rise onto the balls of your feet.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-94">
+    <de>Chin-ups</de>
+    <en>Chin-up</en>
+    <cue-de>Aus dem Hang die Schulterblätter senken, Ellenbogen zu den Rippen ziehen.</cue-de>
+    <cue-en>From a hang, lower your shoulder blades and pull elbows toward your ribs.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-95">
+    <de>Klimmzüge neutral</de>
+    <en>Neutral-Grip Pull-up</en>
+    <cue-de>Aus dem Hang die Schulterblätter senken, Ellenbogen zu den Rippen ziehen.</cue-de>
+    <cue-en>From a hang, lower your shoulder blades and pull elbows toward your ribs.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-96">
+    <de>Klimmzüge assistiert neutral</de>
+    <en>Assisted Neutral-Grip Pull-up</en>
+    <cue-de>Aus dem Hang die Schulterblätter senken, Ellenbogen zu den Rippen ziehen.</cue-de>
+    <cue-en>From a hang, lower your shoulder blades and pull elbows toward your ribs.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-97">
+    <de>Enge Liegestütze</de>
+    <en>Close-Grip Push-up</en>
+    <cue-de>Rumpf und Beine in einer Linie halten, Brust absenken und Boden wegdrücken.</cue-de>
+    <cue-en>Keep a straight body line, lower your chest and push the surface away.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-98">
+    <de>Pike Push-up</de>
+    <en>Pike Push-up</en>
+    <cue-de>Kopf kontrolliert absenken und mit beiden Händen vom Boden wegdrücken.</cue-de>
+    <cue-en>Lower your head under control and press away with both hands.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-99">
+    <de>Handstand-Liegestütze</de>
+    <en>Handstand Push-up</en>
+    <cue-de>Kopf kontrolliert absenken und mit beiden Händen vom Boden wegdrücken.</cue-de>
+    <cue-en>Lower your head under control and press away with both hands.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-100">
+    <de>Inverted Rows</de>
+    <en>Inverted Row</en>
+    <cue-de>Körper gestreckt halten und Brust zur Stange ziehen.</cue-de>
+    <cue-en>Keep your body straight and pull your chest to the bar.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-101">
+    <de>Nordic Hamstring Curl</de>
+    <en>Nordic Hamstring Curl</en>
+    <cue-de>Körper über die Knie langsam absenken und mit den Beinbeugern zurückziehen.</cue-de>
+    <cue-en>Lower around the knees slowly and engage hamstrings to return.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-102">
+    <de>Glute Ham Raise</de>
+    <en>Glute-Ham Raise</en>
+    <cue-de>Körper über die Knie langsam absenken und mit den Beinbeugern zurückziehen.</cue-de>
+    <cue-en>Lower around the knees slowly and engage hamstrings to return.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-103">
+    <de>Reverse Nordic Curl</de>
+    <en>Reverse Nordic Curl</en>
+    <cue-de>Hüfte gestreckt halten und die Knie kontrolliert beugen.</cue-de>
+    <cue-en>Keep hips extended and bend knees with control.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-104">
+    <de>Copenhagen Plank</de>
+    <en>Copenhagen Plank</en>
+    <cue-de>Körper unter Spannung halten und ruhig weiteratmen.</cue-de>
+    <cue-en>Maintain tension through the trunk while breathing steadily.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-105">
+    <de>Dead Bug</de>
+    <en>Dead Bug</en>
+    <cue-de>Gegengleichen Arm und Bein ausstrecken, Becken stabil halten.</cue-de>
+    <cue-en>Reach opposite arm and leg out while keeping hips level.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-106">
+    <de>Bird Dog</de>
+    <en>Bird Dog</en>
+    <cue-de>Gegengleichen Arm und Bein ausstrecken, Becken stabil halten.</cue-de>
+    <cue-en>Reach opposite arm and leg out while keeping hips level.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-107">
+    <de>Hollow Body Hold</de>
+    <en>Hollow Body Hold</en>
+    <cue-de>Körper unter Spannung halten und ruhig weiteratmen.</cue-de>
+    <cue-en>Maintain tension through the trunk while breathing steadily.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-108">
+    <de>Mountain Climbers</de>
+    <en>Mountain Climber</en>
+    <cue-de>Im Stütz abwechselnd die Knie zur Brust führen.</cue-de>
+    <cue-en>Alternate driving knees toward your chest from a plank.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-109">
+    <de>Burpees</de>
+    <en>Burpee</en>
+    <cue-de>Vom Stand in den Stütz wechseln, Füße vorholen und aufrichten.</cue-de>
+    <cue-en>Move from standing to a plank, step back in and stand.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-110">
+    <de>Box Jumps</de>
+    <en>Box Jump</en>
+    <cue-de>Beidbeinig abspringen, weich auf der Box landen und absteigen.</cue-de>
+    <cue-en>Jump off both feet, land softly on the box and step down.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-111">
+    <de>Kettlebell Swing</de>
+    <en>Kettlebell Swing</en>
+    <cue-de>Kugel durch Hüftstreckung beschleunigen und zurückschwingen lassen.</cue-de>
+    <cue-en>Drive the bell with hip extension and let it swing back.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-112">
+    <de>Kettlebell Goblet Squat</de>
+    <en>Kettlebell Goblet Squat</en>
+    <cue-de>Knie in Fußrichtung beugen, ganzen Fuß belasten und gleichmäßig aufstehen.</cue-de>
+    <cue-en>Track knees over toes and stand with even pressure through the feet.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-113">
+    <de>Turkish Get-Up</de>
+    <en>Turkish Get-Up</en>
+    <cue-de>Über Ellenbogen, Hand und Halbkniestand aufstehen und in umgekehrter Reihenfolge zurückkehren.</cue-de>
+    <cue-en>Rise via elbow, hand and half kneel, then reverse the sequence.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-114">
+    <de>Suitcase Carry</de>
+    <en>Suitcase Carry</en>
+    <cue-de>Aufrecht mit gleichmäßigen Schritten gehen, Oberkörper mittig halten.</cue-de>
+    <cue-en>Walk tall with even steps, keeping your torso centered.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-115">
+    <de>Sled Push</de>
+    <en>Sled Push</en>
+    <cue-de>Schlitten mit festen Armen und kurzen Schritten vorwärts schieben.</cue-de>
+    <cue-en>Push the sled with steady arms and short steps.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-116">
+    <de>Sled Pull</de>
+    <en>Sled Pull</en>
+    <cue-de>Zug aufbauen und den Schlitten mit gleichmäßigen Schritten bewegen.</cue-de>
+    <cue-en>Take up the slack and move the sled with even steps.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-117">
+    <de>HS Iso-Lateral Chest Press einarmig</de>
+    <en>HS Single-Arm Iso-Lateral Chest Press</en>
+    <cue-de>Griffe auf Brusthöhe ausrichten und in Druckrichtung führen. Schultern tief halten.</cue-de>
+    <cue-en>Align handles with the chest and press along their path without shrugging.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-118">
+    <de>HS Iso-Lateral Row einarmig</de>
+    <en>HS Single-Arm Iso-Lateral Row</en>
+    <cue-de>Griff zum Rumpf ziehen, Schulterblätter zusammenführen und langsam nach vorn reichen.</cue-de>
+    <cue-en>Row toward your torso, squeeze shoulder blades together, then reach forward.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-119">
+    <de>HS Iso-Lateral Shoulder Press einarmig</de>
+    <en>HS Single-Arm Iso-Lateral Shoulder Press</en>
+    <cue-de>Von Schulterhöhe nach oben drücken, Rippen über dem Becken halten.</cue-de>
+    <cue-en>Press overhead from shoulder height with ribs stacked over the pelvis.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-121">
+    <de>HS Linear Hack Press</de>
+    <en>HS Linear Hack Press</en>
+    <cue-de>Knie in Fußrichtung beugen, ganzen Fuß belasten und gleichmäßig aufstehen.</cue-de>
+    <cue-en>Track knees over toes and stand with even pressure through the feet.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-122">
+    <de>HS Select Leg Extension einbeinig</de>
+    <en>HS Single-Leg Select Extension</en>
+    <cue-de>Knie zur Drehachse ausrichten und das Polster mit dem Schienbein anheben.</cue-de>
+    <cue-en>Align knees with the pivot and lift the pad with your shins.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-123">
+    <de>Brustpresse einarmig Maschine</de>
+    <en>Single-Arm Machine Chest Press</en>
+    <cue-de>Griffe auf Brusthöhe ausrichten und in Druckrichtung führen. Schultern tief halten.</cue-de>
+    <cue-en>Align handles with the chest and press along their path without shrugging.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-124">
+    <de>Reverse Fly Maschine einarmig</de>
+    <en>Single-Arm Reverse Fly Machine</en>
+    <cue-de>Arme auf Schulterhöhe öffnen, den Oberkörper dabei ruhig halten.</cue-de>
+    <cue-en>Open your arms at shoulder level without swinging your torso.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-125">
+    <de>Latzug supiniert</de>
+    <en>Supinated Lat Pulldown</en>
+    <cue-de>Oberkörper ruhig halten, Ellenbogen nach unten führen und den Zug langsam lösen.</cue-de>
+    <cue-en>Keep your torso still, pull elbows down and release slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-126">
+    <de>Kabel-Pullover kniend</de>
+    <en>Kneeling Cable Pullover</en>
+    <cue-de>Arme fast gestreckt in einem Bogen zum Rumpf führen.</cue-de>
+    <cue-en>Sweep nearly straight arms down toward your torso.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-127">
+    <de>Kabel-Seitheben beidarmig</de>
+    <en>Dual Cable Lateral Raise</en>
+    <cue-de>Ellenbogen leicht gebeugt seitlich anheben und langsam absenken.</cue-de>
+    <cue-en>Raise your elbows out to the sides with a slight bend and lower slowly.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-128">
+    <de>Kabel-Face-Pull hoch</de>
+    <en>High Cable Face Pull</en>
+    <cue-de>Seil zum Gesicht ziehen und die Enden neben den Ohren trennen.</cue-de>
+    <cue-en>Pull the rope toward your face, separating the ends beside your ears.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-129">
+    <de>Kabel-Face-Pull mit Außenrotation</de>
+    <en>Face Pull with External Rotation</en>
+    <cue-de>Seil zum Gesicht ziehen und die Enden neben den Ohren trennen.</cue-de>
+    <cue-en>Pull the rope toward your face, separating the ends beside your ears.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-130">
+    <de>Trap-Bar-Kreuzheben</de>
+    <en>Trap Bar Deadlift</en>
+    <cue-de>Gewicht körpernah halten und Knie und Hüfte gemeinsam strecken.</cue-de>
+    <cue-en>Keep the load close and extend knees and hips together.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-131">
+    <de>Defizit-Kreuzheben</de>
+    <en>Deficit Deadlift</en>
+    <cue-de>Gewicht körpernah halten und Knie und Hüfte gemeinsam strecken.</cue-de>
+    <cue-en>Keep the load close and extend knees and hips together.</cue-en>
+  </exercise>
+  <exercise id="ex-extra-132">
+    <de>Einarmiges Kurzhantel-Bankdrücken</de>
+    <en>Single-Arm Dumbbell Bench Press</en>
+    <cue-de>Hanteln neben der Brust absenken und mit stabilen Handgelenken hochdrücken.</cue-de>
+    <cue-en>Lower the weights beside your chest and press with wrists stacked.</cue-en>
+  </exercise>
+  <exercise id="ex-new-201">
+    <de>Landmine Press einarmig</de>
+    <en>Single-Arm Landmine Press</en>
+    <cue-de>Griff schräg nach oben drücken, ohne den Oberkörper zu verdrehen.</cue-de>
+    <cue-en>Press the handle diagonally upward without twisting your trunk.</cue-en>
+  </exercise>
+  <exercise id="ex-new-202">
+    <de>Seitlicher Bandgang</de>
+    <en>Lateral Band Walk</en>
+    <cue-de>Seitlich gegen das Band gehen und Spannung zwischen den Knien halten.</cue-de>
+    <cue-en>Step sideways against the band and maintain tension between knees.</cue-en>
+  </exercise>
 </exerciseNames>

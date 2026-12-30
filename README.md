@@ -1,61 +1,37 @@
-# IronLog – Gym Tracker (Version 0.3.3)
+# IronLog 0.4.0
 
-Mobile-first, offline-first Workout-Tracker als statische PWA für GitHub Pages.
+## Update von 0.3.3
 
-## Starten
-- `index.html` lokal über einen kleinen Webserver öffnen oder den Ordner auf GitHub Pages veröffentlichen.
-- Für PWA-Installation und Service Worker ist HTTPS erforderlich (GitHub Pages liefert HTTPS).
-- iPhone: Seite in Safari öffnen → Teilen → „Zum Home-Bildschirm“.
-- Android: Chrome-Menü → „App installieren“ / „Zum Startbildschirm hinzufügen“.
+1. Auf dem bisherigen Gerät unter **Einstellungen → Datensicherung** ein JSON-Backup exportieren. Überprüfe, dass die Historie zu deinem Google-Konto gehört. Alte Versionen hatten nur einen gemeinsamen Gerätestand. Eine automatische Zuordnung einzelner Trainings zu früheren Konten ist daher nicht möglich.
+2. Andere IronLog-Tabs schließen, Training möglichst beenden und vor dem Wechsel den letzten Abgleich prüfen. Die installierte App und die Website-Daten behalten.
+3. Den gesamten Inhalt des entpackten Ordners ironlog-gym-app am bisherigen GitHub-Pages-Pfad veröffentlichen. Die index.html bleibt auf derselben Ebene. Alle neuen JS-Dateien, die XML-Datei, Manifest, Styles und assets werden benötigt. cloud-config.js enthält die bisherigen öffentlichen Projektwerte. SQL nicht erneut ausführen.
+4. App online öffnen, vollständig schließen und wieder öffnen. Unter **Einstellungen → Über IronLog** auf 0.4.0 prüfen. Alle weiteren Geräte vor dem nächsten Abgleich aktualisieren.
+5. Beim ersten Start von 0.4.0 auf jedem Gerät wird der bisherige Stand dem dort angemeldeten Konto zugeordnet, ohne Anmeldung dem Gastprofil. Bei Gastdaten das exportierte Backup nach dem Anmelden nur in ein leeres Profil importieren. Ein Import ersetzt den gewählten lokalen Stand. Vorhandene Stände auf beiden Seiten vor manueller Auswahl sichern.
+6. Unter **Einstellungen → Datensicherung → Lokale Sicherungen** lässt sich der ursprüngliche Gerätestand exportieren. Er bleibt zusätzlich zur aktuellen Fassung erhalten. Der ursprüngliche Stand kann mit 0.3.3 geöffnet werden. Für 0.4.0 gilt das neue Datenformat 3. Keine neueren Backups mit alten App-Versionen öffnen.
 
-## Was bereits funktioniert
-- Lokale Datenspeicherung über IndexedDB (mit localStorage-Fallback)
-- Workout starten, letzte Satzwerte als Vorschlag übernehmen, Sätze einzeln erfassen/abhaken, Übung hinzufügen/entfernen und Reihenfolge per Drag & Drop (Touch/Maus) oder Pfeilen ändern
-- Manuell steuerbarer Pausentimer mit Standardzeit und Übungs-spezifischer Zeit
-- Mehrere Trainingsprofile verwalten, global genau ein aktiver Plan (oder bewusst keiner), aktive Pläne deaktivieren und komplette Planfamilien inklusive Versionen löschen; absolvierte Workouts bleiben in der Historie erhalten
-- Planbearbeitung speichert neue Versionen; frühere Versionen lassen sich direkt im Bearbeitungsmenü als neue, höchste Version wiederherstellen
-- Bei der Workout-Auswahl stehen alle gespeicherten Trainingsprofile (auch inaktive) und sämtliche Trainingstage zur Auswahl; zusätzlich ist freies Training möglich
-- Übungsbibliothek mit Suche, Filtern und eigenen Übungen
-- Workout-Historie, Monats- und Wochenkalender, Trainingsvolumen, Gewichts- und Wiederholungsverlauf sowie Körperdaten
-- JSON-Backup exportieren/importieren
-- PWA-Manifest und Offline-App-Shell
+## Zählweise
 
-## Version 0.3.3
-Profil auf der Startseite mit Google-Bild oder Initialen. Die untere Navigation hat fünf Einträge. Das Logo oben links öffnet die Startseite.
+Nur erledigte Sätze mit positiven Wiederholungen zählen zu Volumen, Muskelverteilung und Kraftverlauf. Nicht abgehakte Vorschläge bleiben mit einem Strich in den Details erhalten. Alte Sätze ohne Hakenfeld gelten bei positiven Wiederholungen als erledigt. Frühere Trainings bleiben auch dann im Kalender, wenn sie nach der Korrektur kein Volumen haben. Ihr ursprünglicher Aufwand lässt sich ohne Haken nicht zuverlässig rekonstruieren.
 
-## Version 0.3.2
-Google-Login über Supabase. Anleitung in [CLOUD.md](CLOUD.md).
+Das Volumen ist die Summe aus eingegebenem Gewicht in kg mal Wiederholungen. Bei Körpergewicht zählt nur eingegebenes Zusatzgewicht. Beim höchsten Gewicht gewinnt bei Gleichstand der Satz mit den meisten Wiederholungen. Bestleistungen zählen neue persönliche Gewichtsrekorde im Zeitraum. Die Vergleichsbasis umfasst die gesamte frühere Historie.
 
-## Version 0.3.1
-Projektadresse und öffentlicher Schlüssel für IronLog sind eingetragen. Die Datenbank ist eingerichtet. Siehe CLOUD.md für die Anmeldung.
+## Bedienung
 
-## Version 0.3.0
-Optionale Supabase-Sicherung mit E-Mail-Code. Einrichtung und Tests stehen in [CLOUD.md](CLOUD.md).
-Lokale Daten bleiben im bisherigen Format. Bei unterschiedlichen Ständen wählst du die Richtung selbst.
-Import und Zurücksetzen trennen die Cloud auf diesem Gerät. Sie löschen keine Cloud-Daten.
+- Das Logo oben links öffnet die Startseite. Das Profil zeigt Kontodaten und den aktiven Plan.
+- Beim Hinzufügen von Übungen erkennt die App Push, Pull, Beine, Oberkörper und Unterkörper anhand des Trainingstags. Über „Alle Übungen“ bleibt der gesamte Katalog zugänglich.
+- Der Timer läuft manuell. Nach Sperren oder Neuladen berechnet er die Restzeit anhand der gespeicherten Endzeit. Ein Signal bei gesperrtem Telefon ist nicht garantiert.
+- Ein anderer Tab mit neueren Änderungen sperrt den alten Stand. Bei Speicherausfall kannst du das Training erneut speichern oder den Entwurf exportieren.
+- Trainingsdaten liegen vorrangig in IndexedDB. Falls die API fehlt, nutzt die App localStorage mit Web Locks. Bei einem Fehler beim Öffnen einer vorhandenen Datenbank gibt es keinen stillen Wechsel auf einen möglicherweise veralteten Stand.
+- Konto- und Cloud-Verhalten siehe CLOUD.md.
 
-## Bisherige Änderungen
-- Übungsdatenbank deutlich erweitert: Hammer Strength Plate-Loaded/MTS/Select sowie Maschinen, Kabel, Freihantel und Bodyweight.
-- Trainingsplan-Editor speichert nur Sätze und Pausenzeit; Wiederholungen und Gewicht werden im Workout je Satz erfasst.
-- Hell-/Dunkelmodus, Wochen-/Monatskalender, Profilfilter in der Historie und Wiederholungsdiagramm ergänzt.
-- Eigene Übung kann direkt aus dem Workout-Übungsauswahldialog angelegt und übernommen werden.
-- iOS-Eingabezoom verhindert (mindestens 16 px), lange Listen in Modals scrollbar, App-Icons im Offline-Cache.
-- Datenmigration ergänzt: bestehende lokale Übungen, Pläne und Historie bleiben erhalten; neue Starter-Übungen werden ergänzt.
+## Code und Prüfungen
 
-## Noch offen / externe Voraussetzung
-- Die UI ist noch nicht vollständig übersetzt und Übungsbilder fehlen.
-- Automatische Zusammenführung mehrerer Geräte und echte iPhone-/Android-Gerätetests stehen noch aus.
+Klassische getrennte Skripte ohne Build-Schritt. Die Reihenfolge steht in index.html. model.js validiert die Daten, storage.js verwaltet lokale Profile, cloud.js den Abgleich. Der Katalog verwendet stabile IDs. Frühere Verweise auf ex-extra-66 und ex-extra-120 werden auf ex-extra-70 und ex-extra-16 umgeleitet.
 
+Im Projektordner mit Node.js 22 oder neuer ausführen
 
-## Version 0.2.3 – Sprache und Übungsbibliothek
+    node tests/regression.cjs
+    node tests/cloud.cjs
+    node tests/profile.cjs
 
-- Übungsbibliothek als eigener Punkt in der unteren Navigation.
-- Vollständige App-Sprachwahl Deutsch/Englisch unabhängig von der Übungsnamenssprache.
-- Übungsnamen separat in `exercise-names.xml` gepflegt (200 Seed-Übungen mit DE/EN-Namen).
-- Gewichtseinheit kg/lb unabhängig von der App-Sprache; Gewichte werden weiterhin intern in kg gespeichert.
-- XML-Datei und Übersetzungsmodul werden vom Service Worker offline zwischengespeichert.
-
-## Version 0.2.4
-- Die Statistik zählt neue persönliche Gewichtsrekorde im gewählten Zeitraum. Ältere Leistungen bleiben Vergleichsbasis. Nicht abgehakte Vorschläge und Sätze ohne Wiederholungen zählen nicht. Alte Einträge ohne Status gelten als absolviert.
-- Kompaktere mobile Navigation und Kopfzeile, angepasste Statusleiste und Kontraste im Dunkelmodus.
-- Unter Einstellungen → Über IronLog steht der Versionsverlauf ab 0.2.3.
+Die Tests simulieren DOM, Speicher und Netzwerk. Für die Prüfung auf dem echten Gerät die App einmal online öffnen. Anschließend im Flugmodus ein Training starten, den Timer laufen lassen, das Gerät sperren und wieder entsperren. Einen Satz abschließen, App neu öffnen und die Historie kontrollieren. Online wieder verbinden und den Status unter Cloud-Sicherung prüfen.

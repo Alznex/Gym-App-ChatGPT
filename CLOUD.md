@@ -1,4 +1,4 @@
-# IronLog 0.3.3 auf GitHub Pages mit Supabase
+# IronLog 0.4.0 auf GitHub Pages mit Supabase
 
 Du kannst die App ohne Cloud weiterverwenden. Vor dem Update auf dem iPhone in **Einstellungen → Datensicherung → Lokales Backup exportieren** eine JSON-Datei sichern. Die installierte App und ihre Website-Daten behalten.
 
@@ -38,7 +38,7 @@ Speichere die Änderungen. Nutze beim Test exakt diese URL. Der Google-Login ver
 
 Ersetze am bisherigen Speicherort die Dateien durch den Inhalt von `ironlog-gym-app`. Die index.html bleibt auf derselben Ebene wie bisher. Nimm die neuen Dateien cloud.js und cloud-config.js mit. Die Ordner tests sowie SQL und Anleitung brauchst du auf dem Server nicht. Behalte deine ausgefüllte cloud-config.js bei späteren Updates.
 
-Öffne IronLog online, schließe die App vollständig und öffne sie erneut. Unter **Einstellungen → Über IronLog** sollte 0.3.3 stehen. Wenn die alte Version erscheint, prüfe die GitHub-Pages-Veröffentlichung und lade erneut. Website-Daten nicht löschen. Nutze auf dem iPhone dieselbe installierte App, in der deine Trainings zu sehen sind.
+Öffne IronLog online, schließe die App vollständig und öffne sie erneut. Unter **Einstellungen → Über IronLog** sollte 0.4.0 stehen. Wenn die alte Version erscheint, prüfe die GitHub-Pages-Veröffentlichung und lade erneut. Website-Daten nicht löschen. Nutze auf dem iPhone dieselbe installierte App, in der deine Trainings zu sehen sind.
 
 ## Erste Sicherung und Funktionstest
 
@@ -47,20 +47,14 @@ Ersetze am bisherigen Speicherort die Dateien durch den Inhalt von `ironlog-gym-
 3. Ändere offline z. B. die Pausenzeit. Gehe wieder online und lass die App geöffnet. Prüfe den neuen Zeitpunkt des Abgleichs. Bei Bedarf **Jetzt abgleichen** wählen.
 4. Zum Gegencheck öffne die gleiche Adresse in einem zweiten Browser und melde dich mit demselben Google-Konto an. Wähle auf dem leeren Gerät **Cloud → Gerät wiederherstellen**. Prüfe Historie und Pausenzeit.
 
-## Was wird synchronisiert?
+## Abgleich in 0.4.0
 
-Die App speichert lokal in IndexedDB mit localStorage als zweiter Kopie. Nach einer kurzen Ruhezeit, bei App-Start, Rückkehr zur App oder wiederhergestellter Verbindung prüft sie die Cloud. Bei geschlossener App läuft kein garantierter Hintergrunddienst. Vor einem Gerätewechsel den erfolgreichen Abgleich prüfen.
+Lokale Profile bleiben je Google-Benutzer und für Gäste getrennt. Wer sich abmeldet, sieht das Gastprofil. Das ist keine Verschlüsselung des Geräts. Lokale Daten bleiben im Browser erhalten. Das gilt auch für alte 0.3.3-Kopien. Am besten nur auf eigenen Geräten verwenden. Eine Sitzung wird lokal gespeichert und ist nicht im Trainingsexport enthalten.
 
-Gesichert wird der komplette Stand inklusive laufendem Workout, Trainingshistorie, Plänen, Übungen, Einstellungen und Körperdaten. Anmeldedaten werden getrennt im Browser gespeichert. Die Cloud-Daten sind für Projektadministratoren lesbar. Es gibt keine Ende-zu-Ende-Verschlüsselung. Verwende nur vertrauenswürdige Geräte und betreibe keine fremden Skripte unter derselben Web-Domain. Abmelden lässt die lokalen Daten auf dem Gerät.
+Die App speichert zuerst lokal und prüft beim Öffnen, bei Rückkehr zur App, nach Änderungen und bei wiederhergestellter Internetverbindung den Serverstand. Ein Abgleich im Hintergrund bei geschlossener App ist nicht garantiert. Bei bekannter Revision genügen zunächst Metadaten. Unveränderte Stände werden nicht erneut hochgeladen. Bei Änderungen wird ein kompakter Gesamtstand ohne den eingebauten Übungskatalog übertragen. Das bestehende Limit von 8 MiB je Cloud-Stand gilt weiterhin. Projektadministratoren können die Daten lesen.
 
-- Bei einem abweichenden Cloud-Stand pausiert der Upload. Es gibt keine automatische Zusammenführung. Exportiere bei Änderungen auf zwei Geräten beide lokalen Stände vor deiner Entscheidung.
-- **Cloud → Gerät** ersetzt den lokalen Stand und sichert vorher die bisherige Kopie auf dem Gerät. Diese lässt sich in der Cloud-Karte exportieren. Die App behält nur die letzte solche Kopie. Erst ein laufendes Training beenden.
-- **Gerät → Cloud** ersetzt den Cloud-Stand. In der Tabelle bleibt bis zum nächsten Schreibvorgang die vorherige Fassung in previous_payload. Das ist kein dauerhaftes Archiv.
-- Nach Import oder lokalem Zurücksetzen erneut anmelden. Die Cloud bleibt dabei erhalten. Vor einem Kontowechsel beachten, dass alle Konten im selben Browser dieselben lokalen Trainings sehen. Bei mehreren offenen Tabs nur in einem bearbeiten.
-- Die SQL-Tabelle erlaubt bis zu 8 MiB je Datenstand. Bei Speicherfehlern zuerst lokal exportieren. Bei einer abgelaufenen Sitzung erneut anmelden.
+Automatisch zusammengeführt werden unabhängige abgeschlossene Trainings und Körpermessungen mit eigenen IDs aus einem zuvor synchronisierten Profil. Dazu müssen Pläne, eigene Übungen, Einstellungen und Ursprung übereinstimmen und es darf kein Workout laufen. Unvereinbare Änderungen derselben ID werden nicht zusammengeführt. Bei einer Erstverbindung oder widersprüchlichen Daten entscheidest du selbst. Unter „Wiederherstellung & Konflikte“ wird die Zielseite vollständig ersetzt. Vorher beide Stände sichern.
 
-## Tests und Dokumentation
+Zusätzlich zum Original vor 0.4.0 bleiben die letzten drei lokalen Sicherungen vor Import, Zurücksetzen, Wiederherstellung oder automatischer Zusammenführung unter Datensicherung erhalten. In der Cloud bleibt jeweils die vorherige Fassung im Feld previous_payload und lässt sich über die App exportieren. Lokales Zurücksetzen oder Importieren löscht die Cloud nicht. Die bisherige Freigabe zur automatischen Sicherung wird zurückgesetzt. Bei identischen Daten kann die App die Synchronisierung wieder aufnehmen.
 
-Mit Node.js 20 oder neuer im Projektordner `node tests/cloud.cjs` ausführen. Die Tests verwenden simulierte Antworten und keine persönlichen Daten. Ob Google-Login, Datenbankrechte und Gerätezugriff funktionieren, lässt sich erst im eingerichteten Projekt prüfen.
-
-[Google-Login mit Supabase](https://supabase.com/docs/guides/auth/social-sign-in/auth-google) · [Redirect URLs](https://supabase.com/docs/guides/auth/redirect-urls)
+[Google-Anmeldung bei Supabase](https://supabase.com/docs/guides/auth/social-sign-in/auth-google)
